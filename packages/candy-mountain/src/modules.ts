@@ -13,12 +13,11 @@ export const ISSUES_MODULE: ModuleDefinition = {
 export const AGENT_HUB_MODULE: ModuleDefinition = {
   id: 'agent-hub',
   label: 'Agent Hub',
-  description: 'Chat with coding agents and run bots for the project.',
+  description: 'Chat with coding agents in the project and Slack.',
   icon: 'i-lucide-bot',
   plugins: [
     { pluginId: 'agents', defaultAccessLevel: 'manage' },
-    { pluginId: 'bots', defaultAccessLevel: 'manage' },
-    { pluginId: 'team', defaultAccessLevel: 'manage' },
+    { pluginId: 'agents-slack', defaultAccessLevel: 'none' },
     { pluginId: 'chat-claude-code', defaultAccessLevel: 'chat' },
     { pluginId: 'chat-codex', defaultAccessLevel: 'chat' },
   ],

@@ -7,12 +7,11 @@ import { slackDefinition } from '@crab-shack/connection-slack'
 import { overviewDefinition, platformAgentDefinition, type CapabilityRegistryEntry } from '@crab-shack/platform-daemon'
 import { acpDefinition } from '@crab-shack/plugin-acp'
 import { agentsDefinition } from '@crab-shack/plugin-agents'
-import { botsDefinition } from '@crab-shack/plugin-bots'
+import { agentsSlackDefinition } from '@crab-shack/plugin-agents-slack'
 import { chatClaudeCodeDefinition } from '@crab-shack/plugin-chat-claude-code'
 import { chatCodexDefinition } from '@crab-shack/plugin-chat-codex'
 import { deploymentsDefinition } from '@crab-shack/plugin-deployments'
 import { issuesDefinition } from '@crab-shack/plugin-issues'
-import { teamDefinition } from '@crab-shack/plugin-team'
 import { uptimeDefinition } from '@crab-shack/plugin-uptime'
 import { worktreesDefinition } from '@crab-shack/plugin-worktrees'
 
@@ -29,8 +28,7 @@ export const DEFINITIONS = {
   'codex': codexDefinition,
   'chat-codex': chatCodexDefinition,
   'agents': agentsDefinition,
-  'team': teamDefinition,
-  'bots': botsDefinition,
+  'agents-slack': agentsSlackDefinition,
   'uptime': uptimeDefinition,
   'heroku': herokuDefinition,
   'netlify': netlifyDefinition,

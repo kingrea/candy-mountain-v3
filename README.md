@@ -25,17 +25,23 @@ Candy Mountain's plugins and connections are the shared ones. They are developed
 
 | Kind | Packages |
 | --- | --- |
-| Plugin | `@crab-shack/plugin-issues`, `@crab-shack/plugin-chat-claude-code`, `@crab-shack/plugin-chat-codex`, `@crab-shack/plugin-agents`, `@crab-shack/plugin-bots`, `@crab-shack/plugin-team`, `@crab-shack/plugin-uptime`, `@crab-shack/plugin-deployments` |
+| Plugin | `@crab-shack/plugin-issues`, `@crab-shack/plugin-chat-claude-code`, `@crab-shack/plugin-chat-codex`, `@crab-shack/plugin-agents`, `@crab-shack/plugin-agents-slack`, `@crab-shack/plugin-uptime`, `@crab-shack/plugin-deployments` |
 | Plugin with no screen | `@crab-shack/plugin-acp`, `@crab-shack/plugin-worktrees` |
 | Connection, bringing the connection type its id names | `@crab-shack/connection-repository`, `@crab-shack/connection-slack`, `@crab-shack/connection-claude-code`, `@crab-shack/connection-codex`, `@crab-shack/connection-heroku`, `@crab-shack/connection-netlify` |
 
-Each is pinned to one exact version in `apps/daemon/package.json` and in `apps/web/package.json`, the same version in both; taking a new version of a capability is changing those two lines and running `pnpm install` ([below](#taking-a-new-version-of-a-capability)). The Claude Code ACP shim, `@crab-shack/claude-acp`, is not listed: it arrives as a dependency of `@crab-shack/plugin-acp` and `@crab-shack/plugin-bots`, at the version `pnpm-lock.yaml` records.
+Each is pinned to one exact version in `apps/daemon/package.json` and in `apps/web/package.json`, the same version in both; taking a new version of a capability is changing those two lines and running `pnpm install` ([below](#taking-a-new-version-of-a-capability)). The Claude Code ACP shim, `@crab-shack/claude-acp`, is not listed: it arrives as a dependency of `@crab-shack/plugin-acp`, at the version `pnpm-lock.yaml` records.
 
 A capability is part of Candy Mountain when every list names it: the two dependency lines, its entry in `apps/daemon/src/definitions.ts`, and its ids in the product package (`capabilities`, `layers`, `connectionTypes` for a connection, and a module for a plugin with a screen). A missed list names itself: the daemon refuses to boot while the product data and the definitions disagree, naming the capability; `apps/daemon/src/capability-packages.test.ts` fails, naming the package, when a capability is installed but not in the definitions; and a capability the definitions import that the daemon's `package.json` does not list fails `pnpm lint` and `pnpm test`, by name too. `apps/daemon/README.md` has the steps for adding and removing one.
 
 How a capability behaves (its routes, background work, tables, settings and environment variables) is described in its package's `README.md`, in the capabilities repository and in the installed package under `node_modules`. A capability's identity in a database is its id, never its package name: the capability ids, connection type ids, layer ids, table names and migration histories are the ones these packages had when they lived in this repository, so a data directory from before then starts on this build without a migration. Renaming the `cap-<id>` packages to `plugin-<id>` changed no id either.
 
 A fix a capability needs is made in the capabilities repository and released, never patched, vendored or overridden here. A capability particular to Candy Mountain would live here, as `packages/plugin-<id>` or `packages/connection-<id>` under the `@candy-mountain` scope, beside the installed ones; there is none today.
+
+### Upgrading from Bots and Team
+
+This distribution uses platform 0.65.0 and the capability releases that retire Bots and replace Team with Agents in Slack. Agent Hub includes Agents, Agents in Slack, Claude Code and Codex; working copies remain provided by Worktrees. Agents in Slack configuration is admin-only (its module access level is `none`).
+
+Before first starting this upgrade against an existing installation, stop the daemon and back up its data directory. Existing Bots and Team configuration is not converted into Slack exposures automatically. Set up the agent definitions under Agents, then open **Agents in Slack** from each project's home to configure its Slack connection, members and permissions. Old capability tables are left in the database; this product change does not delete them. See the installed `@crab-shack/plugin-agents-slack/README.md` for configuration and work-branch requirements.
 
 ### Taking a new version of a capability
 
@@ -53,7 +59,7 @@ Capabilities have independent versions, so one can move without the others.
 4. `pnpm install`. The lockfile changes; commit it with the two lines.
 5. Run `pnpm lint`, `pnpm typecheck`, `pnpm test` and `pnpm build`.
 
-The Claude Code shim, `@crab-shack/claude-acp`, is not a line here: it arrives as a dependency of `@crab-shack/plugin-acp` and `@crab-shack/plugin-bots`, so it moves when one of those does.
+The Claude Code shim, `@crab-shack/claude-acp`, is not a line here: it arrives as a dependency of `@crab-shack/plugin-acp`, so it moves when that package does.
 
 ### Trying an unreleased capability change
 
@@ -100,7 +106,11 @@ Run from the repo root:
 
 The web app's dev server listens on `127.0.0.1` only, as the daemon does, so it is reachable from this machine alone (under WSL, a browser on the Windows side still reaches it at `http://localhost:4300`). To reach it from another device, ask for it with `NUXT_HOST=0.0.0.0 pnpm dev`, or name one address instead of `0.0.0.0`. Under the default development auth strategy that exposes an admin session to everyone on that network: anyone who can reach the port reads and changes everything through the web app's proxy to the daemon.
 
-Every setting Candy Mountain reads from the environment starts `CRAB_` (the variables are listed in `apps/daemon/README.md`, [Configuration](apps/daemon/README.md#configuration)). Until Candy Mountain moved to platform 0.30.0 they started `CM_`; an old name is never read, and while one is set the daemon refuses to start, naming the new name for each. An existing install renames them in its environment file, after backing up its data directory: [From a version before the CRAB_ names](apps/daemon/README.md#from-a-version-before-the-crab_-names).
+Both dev servers use file polling every 500 ms by default, including the daemon's `tsx watch` and the web app's Nuxt/Vite/Nitro watchers. This reduces pressure on Linux's per-user inotify watch limit (`ENOSPC: System limit for number of file watchers reached`); hot reload still works. Polling uses more CPU than native filesystem events. Set `CHOKIDAR_INTERVAL=1000 pnpm dev` to poll less often, or `CHOKIDAR_USEPOLLING=0 pnpm dev` to use native watchers when capacity is available. These overrides also work when running either app's dev script directly.
+
+Nuxt's CLI still uses native watchers for its configuration and build directories. If other applications exhaust the quota completely, free watches by closing unused editor workspaces or raise the host limit with `sudo sysctl -w fs.inotify.max_user_watches=1048576`. To retain that limit after reboot, put `fs.inotify.max_user_watches=1048576` in `/etc/sysctl.d/99-local-dev-inotify.conf` and run `sudo sysctl --system`.
+
+Every application setting Candy Mountain reads from the environment starts `CRAB_` (the variables are listed in `apps/daemon/README.md`, [Configuration](apps/daemon/README.md#configuration)). Until Candy Mountain moved to platform 0.30.0 they started `CM_`; an old name is never read, and while one is set the daemon refuses to start, naming the new name for each. An existing install renames them in its environment file, after backing up its data directory: [From a version before the CRAB_ names](apps/daemon/README.md#from-a-version-before-the-crab_-names).
 
 Typecheck runs serially on purpose: parallel `tsc` and `nuxt typecheck` runs use enough memory to be killed on a developer machine. Do not raise its concurrency.
 
