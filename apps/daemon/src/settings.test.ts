@@ -1,11 +1,13 @@
 import { existsSync } from 'node:fs'
 import { CANDY_MOUNTAIN_SETTINGS } from '@candy-mountain/candy-mountain'
 import { WORKTREES_SETTINGS } from '@crab-shack/plugin-worktrees'
-import { isCapabilityDefinition, PLATFORM_AGENT_AVATAR, productSettings, ProductError, startPlatform, type Product } from '@crab-shack/platform-daemon'
-import { PLATFORM_RENAMED_VARIABLES, RenamedVariablesError } from '@crab-shack/platform-sdk'
-import { createTempDataDir, type TempDataDir } from '@crab-shack/platform-daemon/testing'
+import { createJiraRestClient, fakeJira, jiraIssueRecord } from '@candy-mountain/connection-jira'
+import { isCapabilityDefinition, PLATFORM_AGENT_AVATAR, productSettings, ProductError, resolveNotificationSettings, startPlatform, type Product } from '@crab-shack/platform-daemon'
+import { PLATFORM_RENAMED_VARIABLES, RenamedVariablesError, type ChatThread } from '@crab-shack/platform-sdk'
+import { createTempDataDir, testKit, type TempDataDir, type TestKit } from '@crab-shack/platform-daemon/testing'
 import { afterEach, describe, expect, it } from 'vitest'
 import { CANDY_MOUNTAIN, candyMountainProduct } from './candy-mountain'
+import type { CapabilityDefinitionOptions } from './definitions'
 import { RENAMED_VARIABLES } from './settings'
 
 const worktreesSettings = (product: Product) => productSettings(product, product.capabilities.filter(isCapabilityDefinition)).get('worktrees')
@@ -67,6 +69,45 @@ describe('the platform agent settings', () => {
       avatar: 'i-lucide-mountain',
     })
     expect(PLATFORM_AGENT_AVATAR).not.toBe('i-lucide-mountain')
+  })
+})
+
+describe('the web app\'s origin', () => {
+  let kit: TestKit | undefined
+  afterEach(async () => {
+    await kit?.close()
+    kit = undefined
+  })
+
+  /** The Candy Mountain link the Jira plugin's agent tools answer for an issue, in the product booted from `env`. */
+  async function jiraIssueLink(env: NodeJS.ProcessEnv, options: CapabilityDefinitionOptions = {}): Promise<unknown> {
+    const jira = fakeJira({ projects: [{ id: '10000', key: 'ABC', name: 'Alphabet' }], issues: [jiraIssueRecord('ABC-1', { summary: 'Fix the login page' })] })
+    const product = candyMountainProduct({ ...options, 'jira': { connect: credentials => createJiraRestClient(credentials, { fetch: jira.fetch }) } }, env)
+    const started = testKit({ product })
+    kit = started
+    const workspace = started.workspace({ slug: 'acme' })
+    started.connection({ type: 'jira', workspace, config: { site: jira.site, email: jira.email, projectKeys: 'ABC' }, secrets: { token: jira.token } })
+    const search = started.platform.runtime.started.find(one => one.definition.id === 'jira-issues')?.runtime.platformAgentTools?.find(tool => tool.name === 'jira_search_issues')
+    // A read asks nothing of the thread.
+    const answer = await search?.call({}, { actor: started.admin.actor, workspace, thread: {} as ChatThread, signal: new AbortController().signal })
+    return ((answer as { data?: { issues?: { candyMountainUrl?: string }[] } } | undefined)?.data?.issues ?? []).map(issue => issue.candyMountainUrl)
+  }
+
+  it('is handed to the Jira plugin from CRAB_WEB_URL, so the links its agent tools answer open from anywhere', async () => {
+    expect(await jiraIssueLink({ CRAB_WEB_URL: 'https://candy.example.com/' })).toEqual(['https://candy.example.com/p/acme/jira-issues/ABC-1'])
+  })
+
+  it('is the platform\'s default when the variable is not set, as for its notification links', async () => {
+    expect(await jiraIssueLink({})).toEqual([`${resolveNotificationSettings({}).webUrl}/p/acme/jira-issues/ABC-1`])
+    expect(resolveNotificationSettings({}).webUrl).toBe('http://127.0.0.1:4300')
+  })
+
+  it('gives way to an origin a caller hands the Jira plugin itself', async () => {
+    expect(await jiraIssueLink({ CRAB_WEB_URL: 'https://candy.example.com' }, { 'jira-issues': { webUrl: 'https://elsewhere.example.com' } })).toEqual(['https://elsewhere.example.com/p/acme/jira-issues/ABC-1'])
+  })
+
+  it('refuses a value that is not an http(s) address, as the platform does', () => {
+    expect(() => candyMountainProduct({}, { CRAB_WEB_URL: 'candy.example.com' })).toThrow('CRAB_WEB_URL must be an http(s) URL')
   })
 })
 

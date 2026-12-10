@@ -7,6 +7,7 @@ export const ISSUES_MODULE: ModuleDefinition = {
   icon: 'i-lucide-list-todo',
   plugins: [
     { pluginId: 'issues', defaultAccessLevel: 'write' },
+    { pluginId: 'jira-issues', defaultAccessLevel: 'write' },
   ],
 }
 

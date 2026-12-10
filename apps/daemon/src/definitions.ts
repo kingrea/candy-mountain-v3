@@ -1,3 +1,5 @@
+import { jiraDefinition } from '@candy-mountain/connection-jira'
+import { jiraIssuesDefinition } from '@candy-mountain/plugin-jira-issues'
 import { claudeCodeDefinition } from '@crab-shack/connection-claude-code'
 import { codexDefinition } from '@crab-shack/connection-codex'
 import { herokuDefinition } from '@crab-shack/connection-heroku'
@@ -32,6 +34,8 @@ export const DEFINITIONS = {
   'uptime': uptimeDefinition,
   'heroku': herokuDefinition,
   'netlify': netlifyDefinition,
+  'jira': jiraDefinition,
+  'jira-issues': jiraIssuesDefinition,
   'deployments': deploymentsDefinition,
   'platform-agent': platformAgentDefinition,
 }
