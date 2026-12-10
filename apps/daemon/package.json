@@ -14,6 +14,8 @@
   },
   "dependencies": {
     "@candy-mountain/candy-mountain": "workspace:*",
+    "@candy-mountain/connection-jira": "workspace:*",
+    "@candy-mountain/plugin-jira-issues": "workspace:*",
     "@crab-shack/connection-claude-code": "0.3.0",
     "@crab-shack/connection-codex": "0.3.0",
     "@crab-shack/connection-heroku": "0.2.22",
