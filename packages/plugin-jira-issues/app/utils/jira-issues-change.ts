@@ -63,7 +63,7 @@ export interface JiraIssuesChangeFailure {
   description: string
   /** One of the routes' codes, a gate code such as `not_granted` or `not_ready`, or `unknown`. */
   code: string
-  /** On `status_unreachable`: where the issue can move now, which the status control offers from then on. */
+  /** On `status_unreachable`: where the issue can move now, until the detail is read again. */
   reachableStatuses: JiraStatus[] | null
 }
 

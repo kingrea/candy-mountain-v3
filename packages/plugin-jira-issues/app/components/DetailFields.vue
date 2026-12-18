@@ -5,6 +5,7 @@ const props = defineProps<{
   slug: string
   issue: JiraIssueDetail
   reachableStatuses: JiraStatus[]
+  refreshing: boolean
 }>()
 
 const emit = defineEmits<{
@@ -12,6 +13,7 @@ const emit = defineEmits<{
   open: [key: string]
   /** A status or assignee change landed (from DetailStatus or DetailAssignee). */
   changed: [change: JiraIssueChangeResponse]
+  statusUnreachable: [reason: string]
 }>()
 
 const type = computed(() => jiraIssuesTypeMeta(props.issue.type))
@@ -26,7 +28,14 @@ const sprintDetail = computed(() => (props.issue.sprint ? jiraIssuesSprintDetail
       Status
     </dt>
     <dd class="min-w-0">
-      <JiraIssuesDetailStatus :slug="slug" :issue="issue" :reachable-statuses="reachableStatuses" @changed="change => emit('changed', change)" />
+      <JiraIssuesDetailStatus
+        :slug="slug"
+        :issue="issue"
+        :reachable-statuses="reachableStatuses"
+        :refreshing="refreshing"
+        @changed="change => emit('changed', change)"
+        @status-unreachable="reason => emit('statusUnreachable', reason)"
+      />
     </dd>
 
     <dt class="text-muted">

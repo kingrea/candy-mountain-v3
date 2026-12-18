@@ -157,29 +157,55 @@ describe('changing a Jira issue’s status from its detail', () => {
     page.unmount()
   })
 
-  it('offers what Jira says the issue can reach now after a status_unreachable refusal', async () => {
+  it('re-reads the detail after a status_unreachable refusal and keeps the reason visible', async () => {
+    const detail = fullDetail()
+    const review = { ...IN_PROGRESS, id: '10002', name: 'Review' }
+    let current = detail
     let fail = true
     const page = await renderSlideover({
       [LIST]: changeList(),
-      [DETAIL]: fullDetail(),
+      [DETAIL]: () => current,
       [MOVE]: () => {
         if (!fail) return changeAnswer({ status: TO_DO }, [IN_PROGRESS, DONE])
-        throw writeFailure(409, { code: 'status_unreachable', message: 'ABC-1 cannot move to Done (10001) from where it is; it can move to To Do (10000).', reachableStatuses: [TO_DO] })
+        current = { ...detail, ...changeAnswer({ status: review, assignee: ME }, [TO_DO, IN_PROGRESS]) }
+        throw writeFailure(409, { code: 'status_unreachable', message: 'ABC-1 cannot move to Done (10001) from Review. It can move to To Do (10000).', reachableStatuses: [TO_DO] })
       },
     })
     await moveTo(page, 'Done')
-    expect(field(page, 'status-error').attributes('description')).toContain('it can move to To Do (10000).')
-    expect(field(page, 'status').attributes('label')).toBe('In Progress')
-    expect(row(page, 'status').attributes('label')).toBe('In Progress')
-    expect(offered(page)).toEqual(['To Do'])
+    expect(reads(page, '/workspaces/acme/jira-issues/ABC-1')).toHaveLength(2)
+    expect(field(page, 'status-error').attributes('title')).toBe("Couldn't move ABC-1 to Done")
+    expect(field(page, 'status-error').attributes('description')).toContain('It can move to To Do (10000).')
+    expect(field(page, 'status').attributes('label')).toBe('Review')
+    expect(pickerValue(page)).toBe(ME.accountId)
+    expect(offered(page)).toEqual(['To Do', 'In Progress'])
 
-    // The next move clears the alert, and the answer's reachable statuses replace the refusal's.
+    // The next move clears the alert and updates the list along with the detail.
     fail = false
     await moveTo(page, 'To Do')
     expect(field(page, 'status-error').exists()).toBe(false)
     expect(field(page, 'status').attributes('label')).toBe('To Do')
     expect(row(page, 'status').attributes('label')).toBe('To Do')
     expect(offered(page)).toEqual(['In Progress', 'Done'])
+    page.unmount()
+  })
+
+  it('keeps the refusal reason visible if Jira cannot re-read the issue', async () => {
+    let refused = false
+    const page = await renderSlideover({
+      [LIST]: changeList(),
+      [DETAIL]: () => {
+        if (refused) throw writeFailure(504, { code: 'jira_unreachable', message: 'Jira did not answer.' })
+        return fullDetail()
+      },
+      [MOVE]: () => {
+        refused = true
+        throw writeFailure(409, { code: 'status_unreachable', message: 'ABC-1 cannot move to Done from Review.', reachableStatuses: [] })
+      },
+    })
+    await moveTo(page, 'Done')
+    const error = field(page, 'error')
+    expect(error.attributes('description')).toContain('Jira did not answer.')
+    expect(error.attributes('description')).toContain('ABC-1 cannot move to Done from Review.')
     page.unmount()
   })
 
@@ -195,6 +221,7 @@ describe('changing a Jira issue’s status from its detail', () => {
     expect(field(page, 'status-error').attributes('description')).toBe('Jira is not ready in this project: its connection failed its last check.')
     expect(field(page, 'status').attributes('label')).toBe('In Progress')
     expect(offered(page)).toEqual(['To Do', 'Done'])
+    expect(reads(page, '/workspaces/acme/jira-issues/ABC-1')).toHaveLength(1)
     page.unmount()
   })
 
