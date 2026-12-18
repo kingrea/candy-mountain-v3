@@ -13,8 +13,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@crab-shack/platform-daemon": "0.65.0",
-    "@crab-shack/platform-sdk": "0.65.0",
+    "@crab-shack/platform-daemon": "0.67.0",
+    "@crab-shack/platform-sdk": "0.67.0",
     "@nuxt/ui": "^4.12.0",
     "hono": "^4.13.14",
     "marked": "^17.0.6",
@@ -32,8 +32,8 @@
     }
   },
   "devDependencies": {
-    "@crab-shack/platform-config": "0.65.0",
-    "@crab-shack/platform-web": "0.65.0",
+    "@crab-shack/platform-config": "0.67.0",
+    "@crab-shack/platform-web": "0.67.0",
     "@types/better-sqlite3": "^9.6.0"
   }
 }

@@ -13,16 +13,16 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@crab-shack/platform-daemon": "0.65.0",
-    "@crab-shack/platform-sdk": "0.65.0",
+    "@crab-shack/platform-daemon": "0.67.0",
+    "@crab-shack/platform-sdk": "0.67.0",
     "marked": "^17.0.6"
   },
   "peerDependencies": {
     "@crab-shack/platform-sdk": "0.x"
   },
   "devDependencies": {
-    "@crab-shack/platform-config": "0.65.0",
-    "@crab-shack/platform-web": "0.65.0",
+    "@crab-shack/platform-config": "0.67.0",
+    "@crab-shack/platform-web": "0.67.0",
     "@types/better-sqlite3": "^9.6.0"
   }
 }

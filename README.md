@@ -21,25 +21,25 @@ Dependencies point one way: the apps depend on the product package, the platform
 
 ## The capabilities
 
-Candy Mountain's plugins and connections are the shared ones. They are developed in [crab-shack/capabilities](https://github.com/crab-shack/capabilities) and published to GitHub Packages one package each, every package at its own version:
+Candy Mountain installs shared plugins and connections developed in [crab-shack/capabilities](https://github.com/crab-shack/capabilities) and published to GitHub Packages. Each package has its own version.
 
 | Kind | Packages |
 | --- | --- |
-| Plugin | `@crab-shack/plugin-issues`, `@crab-shack/plugin-chat-claude-code`, `@crab-shack/plugin-chat-codex`, `@crab-shack/plugin-agents`, `@crab-shack/plugin-agents-slack`, `@crab-shack/plugin-uptime`, `@crab-shack/plugin-deployments` |
+| Plugin | `@crab-shack/plugin-issues`, `@crab-shack/plugin-github-issues`, `@crab-shack/plugin-chat-claude-code`, `@crab-shack/plugin-chat-codex`, `@crab-shack/plugin-agents`, `@crab-shack/plugin-agents-slack`, `@crab-shack/plugin-uptime`, `@crab-shack/plugin-deployments` |
 | Plugin with no screen | `@crab-shack/plugin-acp`, `@crab-shack/plugin-worktrees` |
-| Connection, bringing the connection type its id names | `@crab-shack/connection-repository`, `@crab-shack/connection-slack`, `@crab-shack/connection-claude-code`, `@crab-shack/connection-codex`, `@crab-shack/connection-heroku`, `@crab-shack/connection-netlify` |
+| Connection, bringing the connection type its id names | `@crab-shack/connection-repository`, `@crab-shack/connection-github`, `@crab-shack/connection-slack`, `@crab-shack/connection-claude-code`, `@crab-shack/connection-codex`, `@crab-shack/connection-heroku`, `@crab-shack/connection-netlify` |
 
 Each is pinned to one exact version in `apps/daemon/package.json` and in `apps/web/package.json`, the same version in both; taking a new version of a capability is changing those two lines and running `pnpm install` ([below](#taking-a-new-version-of-a-capability)). The Claude Code ACP shim, `@crab-shack/claude-acp`, is not listed: it arrives as a dependency of `@crab-shack/plugin-acp`, at the version `pnpm-lock.yaml` records.
 
 A capability is part of Candy Mountain when every list names it: the two dependency lines, its entry in `apps/daemon/src/definitions.ts`, and its ids in the product package (`capabilities`, `layers`, `connectionTypes` for a connection, and a module for a plugin with a screen). A missed list names itself: the daemon refuses to boot while the product data and the definitions disagree, naming the capability; `apps/daemon/src/capability-packages.test.ts` fails, naming the package, when a capability is installed but not in the definitions; and a capability the definitions import that the daemon's `package.json` does not list fails `pnpm lint` and `pnpm test`, by name too. `apps/daemon/README.md` has the steps for adding and removing one.
 
-How a capability behaves (its routes, background work, tables, settings and environment variables) is described in its package's `README.md`, in the capabilities repository and in the installed package under `node_modules`. A capability's identity in a database is its id, never its package name: the capability ids, connection type ids, layer ids, table names and migration histories are the ones these packages had when they lived in this repository, so a data directory from before then starts on this build without a migration. Renaming the `cap-<id>` packages to `plugin-<id>` changed no id either.
+Each capability's `README.md` describes its routes, background work, tables, settings and environment variables. Shared packages carry their READMEs in the capabilities repository and in `node_modules`. The published GitHub packages use the existing capability, connection type and layer ids, so they can read saved connections and grants as-is. The platform upgrade adds the core `chat_thread_choices` table.
 
-A fix a capability needs is made in the capabilities repository and released, never patched, vendored or overridden here. A capability particular to Candy Mountain would live here, as `packages/plugin-<id>` or `packages/connection-<id>` under the `@candy-mountain` scope, beside the installed ones; there is none today.
+Fixes to shared capabilities are released from the capabilities repository. Candy Mountain's own Jira connection and Jira issues plugin live in `packages/connection-jira` and `packages/plugin-jira-issues` under the `@candy-mountain` scope.
 
 ### Upgrading from Bots and Team
 
-This distribution uses platform 0.65.0 and the capability releases that retire Bots and replace Team with Agents in Slack. Agent Hub includes Agents, Agents in Slack, Claude Code and Codex; working copies remain provided by Worktrees. Agents in Slack configuration is admin-only (its module access level is `none`).
+This distribution uses platform 0.67.0. The capability releases taken with platform 0.65.0 retired Bots and replaced Team with Agents in Slack. Agent Hub includes Agents, Agents in Slack, Claude Code and Codex; working copies remain provided by Worktrees. Agents in Slack configuration is admin-only (its module access level is `none`).
 
 Before first starting this upgrade against an existing installation, stop the daemon and back up its data directory. Existing Bots and Team configuration is not converted into Slack exposures automatically. Set up the agent definitions under Agents, then open **Agents in Slack** from each project's home to configure its Slack connection, members and permissions. Old capability tables are left in the database; this product change does not delete them. See the installed `@crab-shack/plugin-agents-slack/README.md` for configuration and work-branch requirements.
 

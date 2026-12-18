@@ -8,6 +8,7 @@ export const ISSUES_MODULE: ModuleDefinition = {
   plugins: [
     { pluginId: 'issues', defaultAccessLevel: 'write' },
     { pluginId: 'jira-issues', defaultAccessLevel: 'write' },
+    { pluginId: 'github-issues', defaultAccessLevel: 'write' },
   ],
 }
 

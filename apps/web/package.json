@@ -18,18 +18,20 @@
     "@candy-mountain/plugin-jira-issues": "workspace:*",
     "@crab-shack/connection-claude-code": "0.3.0",
     "@crab-shack/connection-codex": "0.3.0",
+    "@crab-shack/connection-github": "0.1.1",
     "@crab-shack/connection-heroku": "0.2.22",
     "@crab-shack/connection-netlify": "0.2.23",
     "@crab-shack/connection-repository": "0.3.24",
     "@crab-shack/connection-slack": "0.5.8",
-    "@crab-shack/platform-sdk": "0.65.0",
-    "@crab-shack/platform-web": "0.65.0",
+    "@crab-shack/platform-sdk": "0.67.0",
+    "@crab-shack/platform-web": "0.67.0",
     "@crab-shack/plugin-acp": "0.4.0",
     "@crab-shack/plugin-agents": "0.5.0",
     "@crab-shack/plugin-agents-slack": "0.3.0",
     "@crab-shack/plugin-chat-claude-code": "0.3.0",
     "@crab-shack/plugin-chat-codex": "0.3.0",
     "@crab-shack/plugin-deployments": "0.4.13",
+    "@crab-shack/plugin-github-issues": "0.1.1",
     "@crab-shack/plugin-issues": "0.2.22",
     "@crab-shack/plugin-uptime": "0.3.20",
     "@crab-shack/plugin-worktrees": "0.3.17",
@@ -40,7 +42,7 @@
     "vue-router": "^5.4.0"
   },
   "devDependencies": {
-    "@crab-shack/platform-config": "0.65.0",
+    "@crab-shack/platform-config": "0.67.0",
     "@nuxt/eslint": "^1.17.0",
     "vue-tsc": "^3.3.13"
   }

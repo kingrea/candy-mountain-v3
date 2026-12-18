@@ -2,6 +2,7 @@ import { jiraDefinition } from '@candy-mountain/connection-jira'
 import { jiraIssuesDefinition } from '@candy-mountain/plugin-jira-issues'
 import { claudeCodeDefinition } from '@crab-shack/connection-claude-code'
 import { codexDefinition } from '@crab-shack/connection-codex'
+import { githubDefinition } from '@crab-shack/connection-github'
 import { herokuDefinition } from '@crab-shack/connection-heroku'
 import { netlifyDefinition } from '@crab-shack/connection-netlify'
 import { repositoryDefinition } from '@crab-shack/connection-repository'
@@ -13,6 +14,7 @@ import { agentsSlackDefinition } from '@crab-shack/plugin-agents-slack'
 import { chatClaudeCodeDefinition } from '@crab-shack/plugin-chat-claude-code'
 import { chatCodexDefinition } from '@crab-shack/plugin-chat-codex'
 import { deploymentsDefinition } from '@crab-shack/plugin-deployments'
+import { githubIssuesDefinition } from '@crab-shack/plugin-github-issues'
 import { issuesDefinition } from '@crab-shack/plugin-issues'
 import { uptimeDefinition } from '@crab-shack/plugin-uptime'
 import { worktreesDefinition } from '@crab-shack/plugin-worktrees'
@@ -34,6 +36,8 @@ export const DEFINITIONS = {
   'uptime': uptimeDefinition,
   'heroku': herokuDefinition,
   'netlify': netlifyDefinition,
+  'github': githubDefinition,
+  'github-issues': githubIssuesDefinition,
   'jira': jiraDefinition,
   'jira-issues': jiraIssuesDefinition,
   'deployments': deploymentsDefinition,
