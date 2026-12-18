@@ -39,9 +39,15 @@ Fixes to shared capabilities are released from the capabilities repository. Cand
 
 ### Upgrading from Bots and Team
 
-This distribution uses platform 0.67.0. The capability releases taken with platform 0.65.0 retired Bots and replaced Team with Agents in Slack. Agent Hub includes Agents, Agents in Slack, Claude Code and Codex; working copies remain provided by Worktrees. Agents in Slack configuration is admin-only (its module access level is `none`).
+This distribution uses platform 0.67.0. The capability releases taken with platform 0.65.0 retired Bots and replaced Team with Agents in Slack. Agent Hub includes Agents, Agents in Slack, Claude Code and Codex; working copies remain provided by Worktrees. Agents in Slack configuration is admin-only (its module access level is `none`). Administrators set up Slack in each agent's settings on the Agents page. Slack conversations read the local checkout, and members can read Jira issues through the agent wherever the Jira plugin is ready. Jira writes from Slack are refused.
 
-Before first starting this upgrade against an existing installation, stop the daemon and back up its data directory. Existing Bots and Team configuration is not converted into Slack exposures automatically. Set up the agent definitions under Agents, then open **Agents in Slack** from each project's home to configure its Slack connection, members and permissions. Old capability tables are left in the database; this product change does not delete them. See the installed `@crab-shack/plugin-agents-slack/README.md` for configuration and work-branch requirements.
+Before first starting this upgrade against an existing installation, stop the daemon and back up its data directory. Existing Bots and Team configuration is not converted into Slack exposures automatically. Set up the agent definitions under **Agents**, then open each agent’s **Slack** section to configure its connection, members and permissions. Old capability tables are left in the database; this product change does not delete them. See the installed `@crab-shack/plugin-agents-slack/README.md` for configuration and work-branch requirements.
+
+### Upgrading Agents and Agents in Slack to 0.6
+
+Back up the data directory with the daemon stopped. On the first start the Slack migrations move conversation-only settings to the agent and copy each saved Slack branch policy to agents still on Default. A branch rule already set on the agent wins. These settings now apply in product chat too. Review them on the Agents page after upgrading.
+
+The Slack access level `setup` is gone. Candy Mountain keeps the default `none`. Administrators can change settings. Grant `status` alongside `agents.manage` only to let a manager see whether Slack is enabled and connected. The Agents plugin now reserves its ask and handoff tools for the platform assistant. Claude Code and Codex sessions no longer receive them.
 
 ### Taking a new version of a capability
 

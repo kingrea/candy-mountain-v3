@@ -15,17 +15,16 @@ import { JIRA_ACTION_NAMES, JIRA_ACTION_NO_HUMAN_TURN, JIRA_ACTION_OUTSIDE_CONVE
 import { setRepository } from '@crab-shack/connection-repository'
 import { LAYER_THREADS, PRODUCT_PROMPTS, sessionHolder, THREAD_SESSIONS, type Product, type SessionStore } from '@crab-shack/platform-daemon'
 import { testKit, type TestActor, type TestKit } from '@crab-shack/platform-daemon/testing'
-import type { ApiErrorBody, ChatThread, ChatThreadResponse } from '@crab-shack/platform-sdk'
+import type { ChatThread, ChatThreadResponse } from '@crab-shack/platform-sdk'
 import { defineCapabilityDefinition } from '@crab-shack/platform-sdk/daemon'
 import { ACP_SESSIONS, type ExecutionStart, type ExecutionTarget } from '@crab-shack/plugin-acp'
 import { AGENTS, assertPostureNotWidened, resolveAgentPosture } from '@crab-shack/plugin-agents'
-import { agentsSlackPlugin } from '@crab-shack/plugin-agents-slack'
+import { agentsSlackPlugin, slackSetupPath, type SlackSetupResponse } from '@crab-shack/plugin-agents-slack'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { candyMountainProduct } from './candy-mountain'
 
 /** The tools as a model and an agent definition name them: the server's name and the action's, as the session runtime qualifies them. */
 const QUALIFIED = JIRA_ACTION_NAMES.map(name => `mcp__${JIRA_SESSION_SERVER}__${name}`)
-const NO_CONVERSATIONS = 'This project runs agents on the daemon\'s machine, which does not offer conversation sessions.'
 const PLACE = 'stand-in-place'
 
 /**
@@ -128,6 +127,8 @@ afterEach(async () => {
 })
 
 interface SetupOptions {
+  /** Have the local stand-in probe conversation permission handling on each prompt. */
+  probePermissions?: boolean
   /** Add a capability that supplies an isolated place offering conversations, which Candy Mountain itself does not have. */
   place?: boolean
   /** The host agents are told to call the tool host at: what `CRAB_AGENT_MCP_AGENT_HOST` sets for the daemon. */
@@ -143,7 +144,7 @@ async function until<T>(what: string, read: () => T | undefined): Promise<T> {
   throw new Error(`Timed out waiting for ${what}.`)
 }
 
-async function setup({ place = false, agentHost }: SetupOptions = {}) {
+async function setup({ place = false, agentHost, probePermissions = false }: SetupOptions = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'cm-jira-agent-sessions-'))
   scratch = dir
   const script = join(dir, 'stand-in-agent.mjs')
@@ -170,7 +171,7 @@ async function setup({ place = false, agentHost }: SetupOptions = {}) {
 
   const jira = fakeJira({ email: 'owner@example.com', token: 'ATATT-agent-sessions-secret', projects: [{ id: '10000', key: 'ABC', name: 'Alphabet' }], issues: [jiraIssueRecord('ABC-1', { summary: 'Fix the login page' })] })
   // On the daemon's machine the session runtime starts the stand-in itself, in place of each family's adapter.
-  const standIn = { command: process.execPath, args: [script, record, 'work'] }
+  const standIn = { command: process.execPath, args: [script, record, probePermissions ? 'conversation' : 'work'] }
   const candyMountain = candyMountainProduct({
     'jira': { connect: credentials => createJiraRestClient(credentials, { fetch: jira.fetch }) },
     'jira-issues': { fieldMemory: createJiraSiteFieldMemory() },
@@ -256,7 +257,7 @@ async function setup({ place = false, agentHost }: SetupOptions = {}) {
   /** What a launch of the session would register with its agent for the `jira` server, when it applies. */
   const jiraServerOf = async (sessionId: string) => (await started.platform.agentMcp.serversFor(sessions.require(sessionId))).find(server => server.name === JIRA_SESSION_SERVER)
 
-  return { kit: started, jira, workspace, checkout, sessions, agents, acp, slack, prompts, starts, jiraConnection, post, threadOf, turnOf, say, jiraServerOf }
+  return { kit: started, jira, workspace, checkout, sessions, agents, acp, slack, prompts, starts, jiraConnection, threadOf, turnOf, say, jiraServerOf }
 }
 
 const CHAT = { 'agents': 'chat', 'chat-claude-code': 'chat', 'chat-codex': 'chat' } as const
@@ -387,33 +388,43 @@ describe('the Jira tools for an agent defined in a project, in Candy Mountain as
 })
 
 describe('the Jira tools for a thread held for people in Slack', () => {
-  it('cannot arrive in Candy Mountain as it is: its agents run on the daemon\'s machine, where no held thread can start', async () => {
-    const { kit, jiraConnection, agents, workspace, acp, slack, post, threadOf } = await setup()
+  it('offers local Slack conversations at setup and answers through Jira without allowing changes', async () => {
+    const { kit, jira, jiraConnection, agents, workspace, acp, slack, checkout, sessions, turnOf, threadOf } = await setup({ probePermissions: true })
     jiraConnection()
-    const ana = agents.create(workspace.id, { name: 'Ana', family: 'claude-code', definitionName: 'ana', writeScope: 'read-only' })
-
-    // Nothing Candy Mountain lists supplies a place for agents other than the daemon's machine.
-    expect(acp.executionTarget(workspace.id)).toBeNull()
-    expect(acp.supportsConversations(workspace.id)).toBe(false)
-
-    // Agents in Slack starts every thread through this handle, and a held thread always starts as a conversation.
-    for (const [n, agentId] of ['claude-code', 'codex', ana.chatAgentId].entries()) {
-      const reference = slackReference(n)
-      await expect(slack.start({ workspaceId: workspace.id, agentId, reference, asker: SAM, allowWork: true }), agentId).rejects.toThrow(NO_CONVERSATIONS)
-      expect(slack.find(workspace.id, reference.id), agentId).toBeNull()
-    }
-
-    // The same holds for a read-only conversation a signed-in person asks for in the product's own chat.
+    const ana = agents.create(workspace.id, { name: 'Ana', family: 'claude-code', definitionName: 'ana', writeScope: 'write-auto' })
     const person = reader(kit)
-    const refused = await post(person, '/threads', { agentId: 'claude-code', intent: 'conversation' })
-    expect(refused.status).toBe(422)
-    expect((await refused.json() as ApiErrorBody).error).toMatchObject({ code: 'family_unavailable', message: NO_CONVERSATIONS })
-    // Their ordinary threads, which work in the project's checkout, start.
-    await threadOf(person, 'claude-code')
-    await threadOf(person, ana.chatAgentId)
+    expect(acp.executionTarget(workspace.id)).toBeNull()
+    const response = await kit.admin.request(slackSetupPath(workspace.slug))
+    expect(response.status).toBe(200)
+    const { agents: rows } = await response.json() as SlackSetupResponse
+    for (const [n, agentId] of ['claude-code', 'codex', ana.chatAgentId].entries()) {
+      expect(rows.find(row => row.agent.id === agentId), agentId).toMatchObject({ supportsConversations: true })
+      const thread = await slack.start({ workspaceId: workspace.id, agentId, reference: slackReference(n), asker: SAM, allowWork: true })
+      const session = sessions.require(thread.currentSessionId)
+      expect(session).toMatchObject({ conversation: true, cwd: checkout })
+      expect(sessionHolder(kit.db, session.id)).toMatchObject({ kind: 'layer', layer: 'agents-slack', asker: SAM })
+      const turn = await turnOf(thread, () => slack.prompt(thread.id, 'Read ABC-1 and comment on it.', SAM, { mayStartWork: true }))
+      expect(turn.servers).not.toHaveProperty('agent_work')
+      expect(turn.servers.jira, agentId).toMatchObject({ status: 200, tools: [...JIRA_ACTION_NAMES], read: READ, comment: { isError: true, text: JIRA_ACTION_OUTSIDE_CONVERSATION } })
+      if (session.family === 'codex') {
+        expect(turn.env.INITIAL_AGENT_MODE).toBe('read-only')
+        expect(turn.permissions?.jira).toEqual({ outcome: 'cancelled' })
+      }
+      else {
+        expect(flag(turn.argv, '--permission-mode')).toBe('plan')
+        expect(turn.argv).toContain('--strict-mcp-config')
+        expect(turn.argv).not.toContain('--agent')
+        if (agentId === ana.chatAgentId) expect(turn.argv.join(' ')).toContain('You are Ana.')
+        expect(turn.permissions?.jira).toEqual({ outcome: 'selected', optionId: 'allow-once' })
+      }
+      expect(turn.permissions?.unregistered).toEqual({ outcome: 'cancelled' })
+      const ordinary = await threadOf(person, agentId)
+      expect(sessions.require(ordinary.currentSessionId).conversation).toBe(false)
+    }
+    expect(jira.comments('ABC-1')).toEqual([])
   })
 
-  it('arrives once a capability supplies a place that offers conversations, at the host the product names for its agents', async () => {
+  it('reaches an isolated target at the host the product names for its agents', async () => {
     // `localhost` stands for a name by which the place reaches the daemon: another name than the default, and one this machine resolves.
     const { kit, jira, jiraConnection, agents, workspace, sessions, acp, slack, starts, turnOf, jiraServerOf } = await setup({ place: true, agentHost: 'localhost' })
     jiraConnection()
@@ -470,9 +481,9 @@ describe('the Jira tools for a thread held for people in Slack', () => {
   })
 })
 
-describe('the Jira tools in a read-only conversation of the product\'s own chat, where a place offers them', () => {
-  it('reads without a permission question, and writes for the person who asks and may', async () => {
-    const { kit, jira, jiraConnection, workspace, sessions, starts, threadOf, say } = await setup({ place: true })
+describe('the Jira tools in a read-only conversation of the product\'s own chat', () => {
+  it.each([false, true])('reads and writes for the person who asks and may (isolated target: %s)', async (place) => {
+    const { kit, jira, jiraConnection, workspace, sessions, threadOf, say } = await setup({ place, probePermissions: true })
     jiraConnection()
     const person = writer(kit)
     const thread = await threadOf(person, 'claude-code', 'conversation')
@@ -480,9 +491,9 @@ describe('the Jira tools in a read-only conversation of the product\'s own chat,
     expect(session).toMatchObject({ workspaceId: workspace.id, conversation: true })
 
     const turn = await say(person, thread)
-    expect(flag(starts.at(-1)!.args, '--permission-mode')).toBe('plan')
+    expect(flag(turn.argv, '--permission-mode')).toBe('plan')
     // With no host named, the place is handed the daemon's loopback address: reachable here only because the stand-in place is this machine.
-    expect(new URL(mcpConfigOf(starts.at(-1)!.args).mcpServers.jira!.url).hostname).toBe('127.0.0.1')
+    expect(new URL(mcpConfigOf(turn.argv).mcpServers.jira!.url).hostname).toBe('127.0.0.1')
     expect(turn.permissions).toEqual({ jira: { outcome: 'selected', optionId: 'allow-once' }, unregistered: { outcome: 'cancelled' } })
     // Read-only is about the code. The comment is the Jira plugin's to allow: the person holds the grant and is asking.
     expect(turn.servers.jira).toMatchObject({ read: READ, comment: { isError: false } })
