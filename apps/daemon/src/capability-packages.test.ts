@@ -1,14 +1,14 @@
 import { fileURLToPath } from 'node:url'
-import { capabilityPackageProblems, workspacePackages, workspaceRoot } from '@crab-shack/platform-config/package-boundaries'
+import { capabilityPackageProblems, kindOf, workspacePackages, workspaceRoot } from '@crab-shack/platform-config/package-boundaries'
 import { describe, expect, it } from 'vitest'
 import { capabilityDefinitions, DEFINITIONS } from './definitions'
 import { CANDY_MOUNTAIN } from './candy-mountain'
 
 const root = workspaceRoot(fileURLToPath(import.meta.url))!
 const packages = workspacePackages(root)
-const capabilities = [...packages.values()].filter(pkg => pkg.kind === 'capability')
+const daemon = packages.get('@candy-mountain/daemon')!
 // The capability packages installed from the registry, and any the workspace holds.
-const problems = capabilityPackageProblems(packages, { daemon: packages.get('@candy-mountain/daemon')!, listed: Object.keys(DEFINITIONS), definitions: capabilityDefinitions(), connectionTypes: CANDY_MOUNTAIN.connectionTypes })
+const problems = capabilityPackageProblems(packages, { daemon, listed: Object.keys(DEFINITIONS), definitions: capabilityDefinitions(), connectionTypes: CANDY_MOUNTAIN.connectionTypes })
 
 /** The lint allows what package.json lists; the runtime starts declared providers. They must agree. */
 describe('capability packages', () => {
@@ -16,8 +16,13 @@ describe('capability packages', () => {
     expect(problems.placement).toEqual([])
   })
 
+  it('can be found among the installed packages for every capability dependency of the daemon', () => {
+    const dependencies = daemon.dependencies.filter(name => kindOf(name) === 'capability')
+    expect(dependencies.length).toBeGreaterThan(0)
+    expect(dependencies.filter(name => !packages.has(name))).toEqual([])
+  })
+
   it('are each listed by the daemon in DEFINITIONS and in its dependencies, never in one without the other', () => {
-    expect(capabilities.length).toBeGreaterThan(0)
     expect(problems.registration).toEqual([])
   })
 

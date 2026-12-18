@@ -14,12 +14,11 @@
   },
   "dependencies": {
     "@candy-mountain/candy-mountain": "workspace:*",
-    "@candy-mountain/connection-jira": "workspace:*",
-    "@candy-mountain/plugin-jira-issues": "workspace:*",
     "@crab-shack/connection-claude-code": "0.3.0",
     "@crab-shack/connection-codex": "0.3.0",
     "@crab-shack/connection-github": "0.1.1",
     "@crab-shack/connection-heroku": "0.2.22",
+    "@crab-shack/connection-jira": "0.1.1",
     "@crab-shack/connection-netlify": "0.2.23",
     "@crab-shack/connection-repository": "0.3.25",
     "@crab-shack/connection-slack": "0.5.9",
@@ -34,6 +33,7 @@
     "@crab-shack/plugin-deployments": "0.4.13",
     "@crab-shack/plugin-github-issues": "0.1.1",
     "@crab-shack/plugin-issues": "0.2.22",
+    "@crab-shack/plugin-jira-issues": "0.1.1",
     "@crab-shack/plugin-uptime": "0.3.20",
     "@crab-shack/plugin-worktrees": "0.3.17",
     "@hono/node-server": "^2.1.5",
@@ -44,7 +44,7 @@
     "drizzle-orm": "^0.45.4"
   },
   "devDependencies": {
-    "@crab-shack/capabilities-testing": "0.1.44",
+    "@crab-shack/capabilities-testing": "0.1.45",
     "@types/better-sqlite3": "^9.6.0",
     "drizzle-kit": "^0.31.11",
     "tsdown": "^0.23.2",

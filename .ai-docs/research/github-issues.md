@@ -6,9 +6,9 @@ GitHub facts were read on that date from docs.github.com, the GitHub changelog a
 
 ## 1. How the Jira capability is built
 
-Two packages of Candy Mountain's own, each described completely by its README.
+Candy Mountain installs two packages from the shared capabilities repository. Each package's README describes its behavior.
 
-**The connection `jira`** (`packages/connection-jira`) is the only code that talks to Jira.
+**The connection `jira`** is the only code that talks to Jira. Candy Mountain installs it from [@crab-shack/connection-jira](https://github.com/crab-shack/capabilities/blob/main/packages/connection-jira/README.md).
 
 - One connection type, held by the instance or by a project, one per owner. Its fields split into an account (site, email, API token) and a target (the Jira project keys). So a project has a Jira connection of its own, or names its keys on the instance's account, or uses the instance's connection as it is.
 - A health check that signs in, says who as, and reads each named Jira project.
@@ -16,9 +16,10 @@ Two packages of Candy Mountain's own, each described completely by its README.
 - A REST client with a closed list of error codes, the token redacted from every message, no retries of its own.
 - Read operations (search, one issue, comments, assignable people, reachable statuses) and write operations (move, assign, comment), with shapes that hide Jira's field quirks.
 - Conversion between Jira's document format and markdown, both ways.
-- A fake Jira for tests, so no test reaches the real one.
 
-**The plugin `jira-issues`** (`packages/plugin-jira-issues`) is the page and the agent tools. It keeps no copy of issues and owns no tables.
+Tests use the Jira stand-in from `@crab-shack/capabilities-testing`.
+
+**The plugin `jira-issues`** is the page and the agent tools. It keeps no copy of issues and owns no tables. Candy Mountain installs it from [@crab-shack/plugin-jira-issues](https://github.com/crab-shack/capabilities/blob/main/packages/plugin-jira-issues/README.md).
 
 - Manifest: one view (Jira, in the Issues module), three tools (`read`, `write`, `comment`), three access levels (none, read, write). The Jira connection is a required need, so the plugin is ready in a project only while that project's Jira connection is healthy.
 - A wire contract shared by the daemon's routes and the web layer: two reads (the list, one issue) and three writes (status, assignee, comment), with one set of error codes.
@@ -26,7 +27,7 @@ Two packages of Candy Mountain's own, each described completely by its README.
 - The page: a toolbar (search, people filter that starts on 'me', Show done, Group by, when it was read, Refresh), the issues in collapsible groups (by sprint, epic, status or assignee), and one issue in a slide-over and at its own address, with status and assignee changed in place and a comment box.
 - Five agent actions (search, get, transition, assign, comment), defined once and offered three ways: to the platform's built-in assistant, to Claude Code and Codex sessions as the hosted tool server `jira`, and described to those sessions by a few lines of standing instructions. Writes run only while a signed-in person's own message is being answered. An agent's comment ends with a line saying an agent wrote it.
 
-It was built in four phases: the connection, the read-only page, changes from the page, the agent tools. Moving both packages to the shared capabilities repository is tracked as its own epic (`candy-mountain-v3-q92`), and its first bead lists what that repository asks of a published package.
+It was built in four phases: the connection, the read-only page, changes from the page, and the agent tools. Bead `candy-mountain-v3-q92` tracks the move of both packages to the shared capabilities repository.
 
 **The beads Issues plugin** (`@crab-shack/plugin-issues`, shared) is the page the Jira page was modelled on: the same panel, toolbar, groups and slide-over, each plugin with its own components. It has no agent tools and needs a `.beads` directory in a local checkout, so it is never ready for a project whose code is a remote repository.
 

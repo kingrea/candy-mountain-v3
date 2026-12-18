@@ -1,10 +1,12 @@
 import { existsSync } from 'node:fs'
 import { CANDY_MOUNTAIN_SETTINGS } from '@candy-mountain/candy-mountain'
-import { WORKTREES_SETTINGS } from '@crab-shack/plugin-worktrees'
-import { createJiraRestClient, fakeJira, jiraIssueRecord } from '@candy-mountain/connection-jira'
+import { fakeJira, jiraIssueRecord } from '@crab-shack/capabilities-testing'
+import { createJiraRestClient } from '@crab-shack/connection-jira'
 import { isCapabilityDefinition, PLATFORM_AGENT_AVATAR, productSettings, ProductError, resolveNotificationSettings, startPlatform, type Product } from '@crab-shack/platform-daemon'
 import { PLATFORM_RENAMED_VARIABLES, RenamedVariablesError, type ChatThread } from '@crab-shack/platform-sdk'
 import { createTempDataDir, testKit, type TempDataDir, type TestKit } from '@crab-shack/platform-daemon/testing'
+import type { JiraActionIssueLine, JiraActionOutcome } from '@crab-shack/plugin-jira-issues'
+import { WORKTREES_SETTINGS } from '@crab-shack/plugin-worktrees'
 import { afterEach, describe, expect, it } from 'vitest'
 import { CANDY_MOUNTAIN, candyMountainProduct } from './candy-mountain'
 import type { CapabilityDefinitionOptions } from './definitions'
@@ -80,7 +82,7 @@ describe('the web app\'s origin', () => {
   })
 
   /** The Candy Mountain link the Jira plugin's agent tools answer for an issue, in the product booted from `env`. */
-  async function jiraIssueLink(env: NodeJS.ProcessEnv, options: CapabilityDefinitionOptions = {}): Promise<unknown> {
+  async function jiraIssueLink(env: NodeJS.ProcessEnv, options: CapabilityDefinitionOptions = {}): Promise<string[]> {
     const jira = fakeJira({ projects: [{ id: '10000', key: 'ABC', name: 'Alphabet' }], issues: [jiraIssueRecord('ABC-1', { summary: 'Fix the login page' })] })
     const product = candyMountainProduct({ ...options, 'jira': { connect: credentials => createJiraRestClient(credentials, { fetch: jira.fetch }) } }, env)
     const started = testKit({ product })
@@ -88,9 +90,11 @@ describe('the web app\'s origin', () => {
     const workspace = started.workspace({ slug: 'acme' })
     started.connection({ type: 'jira', workspace, config: { site: jira.site, email: jira.email, projectKeys: 'ABC' }, secrets: { token: jira.token } })
     const search = started.platform.runtime.started.find(one => one.definition.id === 'jira-issues')?.runtime.platformAgentTools?.find(tool => tool.name === 'jira_search_issues')
+    expect(search, 'jira-issues must register jira_search_issues').toBeDefined()
     // A read asks nothing of the thread.
-    const answer = await search?.call({}, { actor: started.admin.actor, workspace, thread: {} as ChatThread, signal: new AbortController().signal })
-    return ((answer as { data?: { issues?: { candyMountainUrl?: string }[] } } | undefined)?.data?.issues ?? []).map(issue => issue.candyMountainUrl)
+    const answer = await search!.call({}, { actor: started.admin.actor, workspace, thread: {} as ChatThread, signal: new AbortController().signal }) as JiraActionOutcome<{ issues: JiraActionIssueLine[] }>
+    if (answer.refused) throw new Error(answer.reason)
+    return answer.data.issues.map(issue => issue.productUrl)
   }
 
   it('is handed to the Jira plugin from CRAB_WEB_URL, so the links its agent tools answer open from anywhere', async () => {

@@ -2,7 +2,7 @@
  * Whether the Jira plugin's hosted tool server `jira` reaches the two kinds of agent session Candy Mountain has beside
  * the plain chats: an agent defined in a project (the Agents plugin) and a thread held for people in Slack (Agents in
  * Slack). The product is the real one, with its real session runtime, Agents plugin and layer threads; only the outside
- * is stood in for: Jira by the connection package's fake, the repository's host by canned GitHub answers, and the agent
+ * is stood in for: Jira by the shared testing package's fake, the repository's host by canned GitHub answers, and the agent
  * by a script that speaks the agent protocol and has no model: on every prompt it calls the servers it was handed.
  * No Claude Code or Codex process is started, and nothing reaches Jira, GitHub or Slack.
  */
@@ -10,8 +10,8 @@ import { spawn } from 'node:child_process'
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
-import { createJiraRestClient, createJiraSiteFieldMemory, fakeJira, jiraIssueRecord } from '@candy-mountain/connection-jira'
-import { JIRA_ACTION_NAMES, JIRA_ACTION_NO_HUMAN_TURN, JIRA_ACTION_OUTSIDE_CONVERSATION, JIRA_SESSION_SERVER } from '@candy-mountain/plugin-jira-issues'
+import { fakeJira, jiraIssueRecord } from '@crab-shack/capabilities-testing'
+import { adfToMarkdown, createJiraRestClient, createJiraSiteFieldMemory } from '@crab-shack/connection-jira'
 import { setRepository } from '@crab-shack/connection-repository'
 import { LAYER_THREADS, PRODUCT_PROMPTS, sessionHolder, THREAD_SESSIONS, type Product, type SessionStore } from '@crab-shack/platform-daemon'
 import { testKit, type TestActor, type TestKit } from '@crab-shack/platform-daemon/testing'
@@ -20,11 +20,13 @@ import { defineCapabilityDefinition } from '@crab-shack/platform-sdk/daemon'
 import { ACP_SESSIONS, type ExecutionStart, type ExecutionTarget } from '@crab-shack/plugin-acp'
 import { AGENTS, assertPostureNotWidened, resolveAgentPosture } from '@crab-shack/plugin-agents'
 import { agentsSlackPlugin, slackSetupPath, type SlackSetupResponse } from '@crab-shack/plugin-agents-slack'
+import { createJiraActions, JIRA_ACTION_NAMES, JIRA_ACTION_NO_HUMAN_TURN, JIRA_SESSION_SERVER } from '@crab-shack/plugin-jira-issues'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { candyMountainProduct } from './candy-mountain'
 
 /** The tools as a model and an agent definition name them: the server's name and the action's, as the session runtime qualifies them. */
 const QUALIFIED = JIRA_ACTION_NAMES.map(name => `mcp__${JIRA_SESSION_SERVER}__${name}`)
+const { JIRA_ACTION_OUTSIDE_CONVERSATION } = createJiraActions('Candy Mountain', 'project')
 const PLACE = 'stand-in-place'
 
 /**
@@ -306,7 +308,7 @@ describe('the Jira tools for an agent defined in a project, in Candy Mountain as
     const author = writer(kit)
     const theirs = await threadOf(author, ana.chatAgentId)
     expect((await say(author, theirs)).servers.jira).toMatchObject({ read: READ, comment: { isError: false } })
-    expect(jira.comments('ABC-1')).toHaveLength(1)
+    expect(jira.comments('ABC-1').map(comment => adfToMarkdown(comment.body))).toEqual(['Checked by the stand-in.\n\n*Written by an agent through Candy Mountain.*'])
     // On a prompt the product sent to that thread nobody is asking, so the same agent's comment is refused.
     const noticed = await turnOf(theirs, () => prompts.promptThread(theirs.id, 'A notice arrived about ABC-1.', { label: 'Notice', kind: 'test-notice' }))
     expect(noticed.servers.jira).toMatchObject({ read: READ, comment: { isError: true, text: JIRA_ACTION_NO_HUMAN_TURN } })

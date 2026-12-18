@@ -19,7 +19,7 @@ The build (`tsdown`) bundles the product package, which is TypeScript source, in
 
 The launch tests boot the real product and use an ACP script in place of Claude Code and Codex. The GitHub test checks both families, project access, comment permissions and launches that carry both issue servers. It uses the GitHub stand-in from `@crab-shack/capabilities-testing`. See [Where the GitHub tools arrive](https://github.com/crab-shack/capabilities/blob/main/packages/plugin-github-issues/README.md#where-the-tools-arrive).
 
-The Jira test also covers threads held for people in Slack. See [Where the Jira tools arrive](../../packages/plugin-jira-issues/README.md#where-the-tools-arrive).
+The Jira test uses the Jira stand-in from `@crab-shack/capabilities-testing` and also covers threads held for people in Slack. See [Where the Jira tools arrive](https://github.com/crab-shack/capabilities/blob/main/packages/plugin-jira-issues/README.md#where-the-tools-arrive).
 
 ## Adding or removing a capability
 
@@ -31,7 +31,7 @@ A capability is its package plus one entry in each list that names it. For a cap
 4. `packages/candy-mountain/src/product.ts`: the id in `capabilities`, in `layers` when the package has a web layer, and in `connectionTypes` when it is a connection; `packages/candy-mountain/src/modules.ts`: a member `{ pluginId: '<id>', defaultAccessLevel }` in the `plugins` of the module that holds a plugin with a screen.
 5. `pnpm install`.
 
-A capability particular to Candy Mountain is written here instead: `packages/plugin-<id>` (or `packages/connection-<id>` for a connection) under the `@candy-mountain` scope, to the conventions in the platform's `packages/platform-daemon/README.md` (copy the base's `packages/plugin-template`, whose README walks through the copy step by step), with `"@candy-mountain/plugin-<id>": "workspace:*"` as its dependency line in both apps and the rest of the list unchanged. Candy Mountain's own are the `jira` connection (`packages/connection-jira`) and the `jira-issues` plugin (`packages/plugin-jira-issues`).
+A new capability particular to Candy Mountain starts in `packages/plugin-<id>` (or `packages/connection-<id>` for a connection) under the `@candy-mountain` scope. The platform's `packages/plugin-template` README explains how to set up the package. Use `"@candy-mountain/plugin-<id>": "workspace:*"` as its dependency line in both apps and follow the remaining steps above.
 
 Removing one is the reverse: the two dependency lines, the import and the entry, its ids from `product.ts` and its member from `modules.ts`, then `pnpm install`. A missed list names itself: the daemon refuses to boot while the product data and the definitions disagree (`assertProduct`); `capability-packages.test.ts` fails naming a package that is installed but not in `DEFINITIONS`; a package `DEFINITIONS` imports that the daemon's `package.json` does not list fails the lint (`crab-packages`) and, once `pnpm install` has dropped it, the tests' import of it; and `packages/candy-mountain/src/product.test.ts` fails while a module names an unlisted plugin. A capability that others need goes with its dependents: the daemon refuses to boot a definition whose `dependsOn`, required connection type or required workspace fact has gone, naming both. Variables a removed capability read (below) are ignored.
 
@@ -127,8 +127,8 @@ Each installed package carries its own `README.md` (in crab-shack/capabilities u
 | The `claude-code`, `codex`, `heroku` and `netlify` connection types | `@crab-shack/connection-claude-code`, `@crab-shack/connection-codex`, `@crab-shack/connection-heroku`, `@crab-shack/connection-netlify` |
 | The `github` connection, account token and project repositories | `@crab-shack/connection-github` |
 | The GitHub page in the Issues module and the agents' GitHub tools | `@crab-shack/plugin-github-issues` |
-| The `jira` connection, account credentials and Jira projects | [@candy-mountain/connection-jira](../../packages/connection-jira/README.md) |
-| The Jira page in the Issues module and the agents' Jira tools | [@candy-mountain/plugin-jira-issues](../../packages/plugin-jira-issues/README.md) |
+| The `jira` connection, account credentials and Jira projects | [@crab-shack/connection-jira](https://github.com/crab-shack/capabilities/blob/main/packages/connection-jira/README.md) |
+| The Jira page in the Issues module and the agents' Jira tools | [@crab-shack/plugin-jira-issues](https://github.com/crab-shack/capabilities/blob/main/packages/plugin-jira-issues/README.md) |
 | The Claude Code ACP shim | `@crab-shack/claude-acp` |
 
 The sections below describe the platform's subsystems as this daemon runs them.
@@ -337,7 +337,7 @@ A type that keeps per-connection state outside the database (an agent home) clea
 
 The daemon keeps the credentials for each service. It gives a session a bearer token for each MCP server that applies to it and checks access again on every request. The default host listens on loopback at a random port. Claude Code receives a strict MCP configuration and Codex receives a list of enabled tools in `CODEX_CONFIG`.
 
-Slack threads start read-only in the local repository checkout. Agents in Slack can offer `post_blocks` for the current Slack thread. When Jira is ready, the agent can read issues through [the Jira server](../../packages/plugin-jira-issues/README.md#where-the-tools-arrive). Jira refuses changes from Slack even when the sender may request work. In product chat, Jira checks the signed-in person's permissions and whether they asked in the current turn.
+Slack threads start read-only in the local repository checkout. Agents in Slack can offer `post_blocks` for the current Slack thread. When Jira is ready, the agent can read issues through the Jira server. Jira refuses changes from Slack even when the sender may request work. In product chat, Jira checks the signed-in person's permissions and whether they asked in the current turn. See [Where the Jira tools arrive](https://github.com/crab-shack/capabilities/blob/main/packages/plugin-jira-issues/README.md#where-the-tools-arrive).
 
 ## Gateway connection
 

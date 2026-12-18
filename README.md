@@ -25,9 +25,9 @@ Candy Mountain installs shared plugins and connections developed in [crab-shack/
 
 | Kind | Packages |
 | --- | --- |
-| Plugin | `@crab-shack/plugin-issues`, `@crab-shack/plugin-github-issues`, `@crab-shack/plugin-chat-claude-code`, `@crab-shack/plugin-chat-codex`, `@crab-shack/plugin-agents`, `@crab-shack/plugin-agents-slack`, `@crab-shack/plugin-uptime`, `@crab-shack/plugin-deployments` |
+| Plugin | `@crab-shack/plugin-issues`, `@crab-shack/plugin-github-issues`, `@crab-shack/plugin-jira-issues`, `@crab-shack/plugin-chat-claude-code`, `@crab-shack/plugin-chat-codex`, `@crab-shack/plugin-agents`, `@crab-shack/plugin-agents-slack`, `@crab-shack/plugin-uptime`, `@crab-shack/plugin-deployments` |
 | Plugin with no screen | `@crab-shack/plugin-acp`, `@crab-shack/plugin-worktrees` |
-| Connection, bringing the connection type its id names | `@crab-shack/connection-repository`, `@crab-shack/connection-github`, `@crab-shack/connection-slack`, `@crab-shack/connection-claude-code`, `@crab-shack/connection-codex`, `@crab-shack/connection-heroku`, `@crab-shack/connection-netlify` |
+| Connection, bringing the connection type its id names | `@crab-shack/connection-repository`, `@crab-shack/connection-github`, `@crab-shack/connection-jira`, `@crab-shack/connection-slack`, `@crab-shack/connection-claude-code`, `@crab-shack/connection-codex`, `@crab-shack/connection-heroku`, `@crab-shack/connection-netlify` |
 
 Each is pinned to one exact version in `apps/daemon/package.json` and in `apps/web/package.json`, the same version in both; taking a new version of a capability is changing those two lines and running `pnpm install` ([below](#taking-a-new-version-of-a-capability)). The Claude Code ACP shim, `@crab-shack/claude-acp`, is not listed: it arrives as a dependency of `@crab-shack/plugin-acp`, at the version `pnpm-lock.yaml` records.
 
@@ -35,7 +35,7 @@ A capability is part of Candy Mountain when every list names it: the two depende
 
 Each capability's `README.md` describes its routes, background work, tables, settings and environment variables. Shared packages carry their READMEs in the capabilities repository and in `node_modules`. The published GitHub packages use the existing capability, connection type and layer ids, so they can read saved connections and grants as-is. The platform upgrade adds the core `chat_thread_choices` table.
 
-Fixes to shared capabilities are released from the capabilities repository. Candy Mountain's own Jira connection and Jira issues plugin live in `packages/connection-jira` and `packages/plugin-jira-issues` under the `@candy-mountain` scope.
+The shared Jira packages load existing connections and grants under the same ids. Jira agent actions return the issue's Candy Mountain address in `productUrl`, using the web origin set by `CRAB_WEB_URL`.
 
 ### Upgrading from Bots and Team
 
