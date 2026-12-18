@@ -138,3 +138,5 @@ Put it under `apps/` or `packages/`, depend on `@crab-shack/platform-config` (th
 ```
 
 A package with nothing to build leaves out `build`. Its tests are found by its own `vitest.config.ts`; there is no root list to register in.
+
+<!-- PR test: harmless README tweak -->
