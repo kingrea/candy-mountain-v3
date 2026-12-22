@@ -11,7 +11,7 @@
   "scripts": {
     "preinstall": "node scripts/only-pnpm.mjs",
     "prepare": "platform-check-linked --install-hook",
-    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+    "dev": "node scripts/dev.mjs",
     "build": "turbo run build",
     "lint": "platform-check-linked && turbo run lint lint:root",
     "lint:root": "eslint . --ignore-pattern 'apps/**' --ignore-pattern 'packages/**'",
@@ -19,7 +19,7 @@
     "test": "turbo run test"
   },
   "devDependencies": {
-    "@crab-shack/platform-config": "0.67.0",
+    "@crab-shack/platform-config": "0.67.4",
     "@types/node": "^22.20.5",
     "eslint": "^10.13.0",
     "happy-dom": "^21.0.4",
