@@ -167,8 +167,8 @@ importers:
   .:
     devDependencies:
       '@crab-shack/platform-config':
-        specifier: 0.67.6
-        version: 0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+        specifier: 0.68.5
+        version: 0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
       '@types/node':
         specifier: ^22.20.5
         version: 22.20.5
@@ -194,11 +194,11 @@ importers:
         specifier: workspace:*
         version: link:../../packages/candy-mountain
       '@crab-shack/platform-cli':
-        specifier: 0.67.6
-        version: 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(hono@4.13.14)(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+        specifier: 0.68.5
+        version: 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(hono@4.13.14)(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
       '@crab-shack/platform-config':
-        specifier: 0.67.6
-        version: 0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+        specifier: 0.68.5
+        version: 0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
     devDependencies:
       tsdown:
         specifier: ^0.23.2
@@ -210,71 +210,71 @@ importers:
         specifier: workspace:*
         version: link:../../packages/candy-mountain
       '@crab-shack/connection-claude-code':
-        specifier: 0.3.2
-        version: 0.3.2(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7))(vue@3.5.44(typescript@6.0.3))
+        specifier: 0.3.3
+        version: 0.3.3(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff))(vue@3.5.44(typescript@6.0.3))
       '@crab-shack/connection-codex':
-        specifier: 0.3.2
-        version: 0.3.2(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7))(vue@3.5.44(typescript@6.0.3))
+        specifier: 0.3.3
+        version: 0.3.3(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff))(vue@3.5.44(typescript@6.0.3))
       '@crab-shack/connection-github':
-        specifier: 0.1.1
-        version: 0.1.1(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+        specifier: 0.1.2
+        version: 0.1.2(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
       '@crab-shack/connection-heroku':
-        specifier: 0.2.23
-        version: 0.2.23(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/connection-jira':
-        specifier: 0.1.1
-        version: 0.1.1(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/connection-netlify':
-        specifier: 0.2.25
-        version: 0.2.25(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/connection-repository':
-        specifier: 0.3.37
-        version: 0.3.37(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/connection-slack':
-        specifier: 0.5.9
-        version: 0.5.9(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-config':
-        specifier: 0.67.6
-        version: 0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-daemon':
-        specifier: 0.67.6
-        version: 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk':
-        specifier: 0.67.6
-        version: 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
-      '@crab-shack/plugin-acp':
-        specifier: 0.4.10
-        version: 0.4.10(dd1f9290b9a623e428460b2f32fed7a7)
-      '@crab-shack/plugin-agents':
-        specifier: 0.6.13
-        version: 0.6.13(c90d6330b01b5ccdffed266f45e6aea3)
-      '@crab-shack/plugin-agents-slack':
-        specifier: 0.6.1
-        version: 0.6.1(265fb22953ccda7f7b08b9ae6b3159ff)
-      '@crab-shack/plugin-chat-claude-code':
-        specifier: 0.3.4
-        version: 0.3.4(b5e1655bca1fe8b4431231c2f2c57875)
-      '@crab-shack/plugin-chat-codex':
-        specifier: 0.3.4
-        version: 0.3.4(fab146539380a27f841a51ded4b2c735)
-      '@crab-shack/plugin-deployments':
-        specifier: 0.4.31
-        version: 0.4.31(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/plugin-github-issues':
-        specifier: 0.1.4
-        version: 0.1.4(f4bb1e6cf9a37812a098c539b05f02e3)
-      '@crab-shack/plugin-issues':
         specifier: 0.2.24
-        version: 0.2.24(560d9d95ed9090c448bf4455788ffbba)
+        version: 0.2.24(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/connection-jira':
+        specifier: 0.1.2
+        version: 0.1.2(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/connection-netlify':
+        specifier: 0.2.27
+        version: 0.2.27(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/connection-repository':
+        specifier: 0.3.39
+        version: 0.3.39(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/connection-slack':
+        specifier: 0.5.10
+        version: 0.5.10(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-config':
+        specifier: 0.68.5
+        version: 0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-daemon':
+        specifier: 0.68.5
+        version: 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk':
+        specifier: 0.68.5
+        version: 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/plugin-acp':
+        specifier: 0.4.11
+        version: 0.4.11(151fd8c2e2ba80566d0073d2852e95ff)
+      '@crab-shack/plugin-agents':
+        specifier: 0.6.14
+        version: 0.6.14(365ed616b434670b0c5399e34de0e6e7)
+      '@crab-shack/plugin-agents-slack':
+        specifier: 0.6.2
+        version: 0.6.2(a91fb8a76981402aaabe5aa77d8a03b1)
+      '@crab-shack/plugin-chat-claude-code':
+        specifier: 0.3.5
+        version: 0.3.5(dd4e1d564d43383c91d8942118b40def)
+      '@crab-shack/plugin-chat-codex':
+        specifier: 0.3.5
+        version: 0.3.5(ac9f65c1547ea4e453f6ce43912c552d)
+      '@crab-shack/plugin-deployments':
+        specifier: 0.4.35
+        version: 0.4.35(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/plugin-github-issues':
+        specifier: 0.1.5
+        version: 0.1.5(e64007e59adb9dc9d3e6c6d6091bfb05)
+      '@crab-shack/plugin-issues':
+        specifier: 0.2.25
+        version: 0.2.25(d5969e62119e5a5c6e9cea4f44fd77eb)
       '@crab-shack/plugin-jira-issues':
-        specifier: 0.1.4
-        version: 0.1.4(860301ffc52722e6c39d17cf8404178e)
+        specifier: 0.1.5
+        version: 0.1.5(c0da39e6253a20cbc745c16f5dfd0fc2)
       '@crab-shack/plugin-uptime':
-        specifier: 0.3.21
-        version: 0.3.21(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+        specifier: 0.3.22
+        version: 0.3.22(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
       '@crab-shack/plugin-worktrees':
-        specifier: 0.3.18
-        version: 0.3.18(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
+        specifier: 0.3.19
+        version: 0.3.19(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       '@hono/node-server':
         specifier: ^2.1.5
         version: 2.1.5(hono@4.13.14)
@@ -295,8 +295,8 @@ importers:
         version: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
     devDependencies:
       '@crab-shack/capabilities-testing':
-        specifier: 0.1.50
-        version: 0.1.50(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))
+        specifier: 0.1.51
+        version: 0.1.51(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))
       '@types/better-sqlite3':
         specifier: ^9.6.0
         version: 9.6.0
@@ -316,68 +316,68 @@ importers:
         specifier: workspace:*
         version: link:../../packages/candy-mountain
       '@crab-shack/connection-claude-code':
-        specifier: 0.3.2
-        version: 0.3.2(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7))(vue@3.5.44(typescript@6.0.3))
+        specifier: 0.3.3
+        version: 0.3.3(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff))(vue@3.5.44(typescript@6.0.3))
       '@crab-shack/connection-codex':
-        specifier: 0.3.2
-        version: 0.3.2(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7))(vue@3.5.44(typescript@6.0.3))
+        specifier: 0.3.3
+        version: 0.3.3(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff))(vue@3.5.44(typescript@6.0.3))
       '@crab-shack/connection-github':
-        specifier: 0.1.1
-        version: 0.1.1(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+        specifier: 0.1.2
+        version: 0.1.2(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
       '@crab-shack/connection-heroku':
-        specifier: 0.2.23
-        version: 0.2.23(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/connection-jira':
-        specifier: 0.1.1
-        version: 0.1.1(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/connection-netlify':
-        specifier: 0.2.25
-        version: 0.2.25(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/connection-repository':
-        specifier: 0.3.37
-        version: 0.3.37(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/connection-slack':
-        specifier: 0.5.9
-        version: 0.5.9(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-sdk':
-        specifier: 0.67.6
-        version: 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
-      '@crab-shack/platform-web':
-        specifier: 0.67.6
-        version: 0.67.6(4676216cbc62d6024024456077fb9c20)
-      '@crab-shack/plugin-acp':
-        specifier: 0.4.10
-        version: 0.4.10(dd1f9290b9a623e428460b2f32fed7a7)
-      '@crab-shack/plugin-agents':
-        specifier: 0.6.13
-        version: 0.6.13(c90d6330b01b5ccdffed266f45e6aea3)
-      '@crab-shack/plugin-agents-slack':
-        specifier: 0.6.1
-        version: 0.6.1(265fb22953ccda7f7b08b9ae6b3159ff)
-      '@crab-shack/plugin-chat-claude-code':
-        specifier: 0.3.4
-        version: 0.3.4(b5e1655bca1fe8b4431231c2f2c57875)
-      '@crab-shack/plugin-chat-codex':
-        specifier: 0.3.4
-        version: 0.3.4(fab146539380a27f841a51ded4b2c735)
-      '@crab-shack/plugin-deployments':
-        specifier: 0.4.31
-        version: 0.4.31(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/plugin-github-issues':
-        specifier: 0.1.4
-        version: 0.1.4(f4bb1e6cf9a37812a098c539b05f02e3)
-      '@crab-shack/plugin-issues':
         specifier: 0.2.24
-        version: 0.2.24(560d9d95ed9090c448bf4455788ffbba)
+        version: 0.2.24(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/connection-jira':
+        specifier: 0.1.2
+        version: 0.1.2(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/connection-netlify':
+        specifier: 0.2.27
+        version: 0.2.27(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/connection-repository':
+        specifier: 0.3.39
+        version: 0.3.39(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/connection-slack':
+        specifier: 0.5.10
+        version: 0.5.10(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-sdk':
+        specifier: 0.68.5
+        version: 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-web':
+        specifier: 0.68.5
+        version: 0.68.5(4676216cbc62d6024024456077fb9c20)
+      '@crab-shack/plugin-acp':
+        specifier: 0.4.11
+        version: 0.4.11(151fd8c2e2ba80566d0073d2852e95ff)
+      '@crab-shack/plugin-agents':
+        specifier: 0.6.14
+        version: 0.6.14(365ed616b434670b0c5399e34de0e6e7)
+      '@crab-shack/plugin-agents-slack':
+        specifier: 0.6.2
+        version: 0.6.2(a91fb8a76981402aaabe5aa77d8a03b1)
+      '@crab-shack/plugin-chat-claude-code':
+        specifier: 0.3.5
+        version: 0.3.5(dd4e1d564d43383c91d8942118b40def)
+      '@crab-shack/plugin-chat-codex':
+        specifier: 0.3.5
+        version: 0.3.5(ac9f65c1547ea4e453f6ce43912c552d)
+      '@crab-shack/plugin-deployments':
+        specifier: 0.4.35
+        version: 0.4.35(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/plugin-github-issues':
+        specifier: 0.1.5
+        version: 0.1.5(e64007e59adb9dc9d3e6c6d6091bfb05)
+      '@crab-shack/plugin-issues':
+        specifier: 0.2.25
+        version: 0.2.25(d5969e62119e5a5c6e9cea4f44fd77eb)
       '@crab-shack/plugin-jira-issues':
-        specifier: 0.1.4
-        version: 0.1.4(860301ffc52722e6c39d17cf8404178e)
+        specifier: 0.1.5
+        version: 0.1.5(c0da39e6253a20cbc745c16f5dfd0fc2)
       '@crab-shack/plugin-uptime':
-        specifier: 0.3.21
-        version: 0.3.21(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+        specifier: 0.3.22
+        version: 0.3.22(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
       '@crab-shack/plugin-worktrees':
-        specifier: 0.3.18
-        version: 0.3.18(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
+        specifier: 0.3.19
+        version: 0.3.19(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       '@iconify-json/lucide':
         specifier: ^1.2.147
         version: 1.2.147
@@ -395,8 +395,8 @@ importers:
         version: 5.4.0(@vue/compiler-sfc@3.5.44)(esbuild@0.28.2)(rolldown@1.2.15)(rollup@4.65.1)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vue@3.5.44(typescript@6.0.3))
     devDependencies:
       '@crab-shack/platform-config':
-        specifier: 0.67.6
-        version: 0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+        specifier: 0.68.5
+        version: 0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
       '@nuxt/eslint':
         specifier: ^1.17.0
         version: 1.17.0(@nuxt/schema@4.6.2)(@typescript-eslint/utils@8.72.0(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.44)(confbox@0.3.1)(crossws@0.4.16(srvx@1.0.7))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.4)(rolldown@1.2.15)(rollup@4.65.1)(srvx@1.0.7)(supports-color@10.2.2)(typescript@6.0.3)(unplugin@3.5.0(esbuild@0.28.2)(rolldown@1.2.15)(rollup@4.65.1)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
@@ -407,12 +407,12 @@ importers:
   packages/candy-mountain:
     dependencies:
       '@crab-shack/platform-sdk':
-        specifier: 0.67.6
-        version: 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+        specifier: 0.68.5
+        version: 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
     devDependencies:
       '@crab-shack/platform-config':
-        specifier: 0.67.6
-        version: 0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+        specifier: 0.68.5
+        version: 0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
 
 packages:
 
@@ -660,188 +660,188 @@ packages:
   '@colordx/core@7.3.0':
     resolution: {integrity: sha512-LVzTTPhX7wpy7TkGjouA9zbbCBIw92RGm7ZQqSKFE0oYE3sMx2FGXz90eVpgw7k/+wrrY+qJ86nHXifZWMS5jA==}
 
-  '@crab-shack/capabilities-testing@0.1.50':
-    resolution: {integrity: sha512-22Qld4TQJyWhGMY8IcxB2Woxjuqg0RDDeosumPt97DvwyLu46UAih1R8b2UVn1LURSSy3APw6tqBhs0+LColuQ==, tarball: https://npm.pkg.github.com/download/@crab-shack/capabilities-testing/0.1.50/711009898b032991fc16a337d09adaa391479de8}
+  '@crab-shack/capabilities-testing@0.1.51':
+    resolution: {integrity: sha512-CWWVFWVEBc9hvnAW4PkNvZa3GcRAFr4hmMgaHAdirRtRdKe49sENYKmBMiCQipUjrvJS5xLLQU0IDyZshCjsDw==, tarball: https://npm.pkg.github.com/download/@crab-shack/capabilities-testing/0.1.51/c58caf8788ee98cc7a42517f9b48c9c90be44213}
     peerDependencies:
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
 
   '@crab-shack/claude-acp@0.1.2':
     resolution: {integrity: sha512-/KwvBGgfnFlSBBfvkQz/Q+ExlwRFmQJCSmqt0PhHg3yce89z1U2elvqb6VLJJYhnYZWDvEyDWymsfFKccO/zmg==, tarball: https://npm.pkg.github.com/download/@crab-shack/claude-acp/0.1.2/ad51e1aae0229bdabed218528ffffae6381f6f9b}
     hasBin: true
 
-  '@crab-shack/connection-claude-code@0.3.2':
-    resolution: {integrity: sha512-IhGuSTKg4e0hKGlPe6eelfR6CN46oajpt0/UZvDgaStpE268GKLUxTpaAUVJVID6D6M0i1VEdc95JWHLraKTpQ==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-claude-code/0.3.2/81b4fc6a364e77d71436a74b11e036cfbf796974}
+  '@crab-shack/connection-claude-code@0.3.3':
+    resolution: {integrity: sha512-n0z02Z8c1IfF2IsXeVReFtB7Dz7JljIQ6Z8zVfHvWCzN9MvWqcfVHkhJQnk/j0ni5rvhokaBwI5sWgAsU0Y7rQ==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-claude-code/0.3.3/2229144483eb9c336ec2d110f4d3d0792c1d7029}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
-      '@crab-shack/plugin-acp': ^0.4.10
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
+      '@crab-shack/plugin-acp': ^0.4.11
       vue: ^3.5.44
 
-  '@crab-shack/connection-codex@0.3.2':
-    resolution: {integrity: sha512-DpO1qQVL1lkwsFufj8lP0CtJGFc2bxP0MOUUyaSxkXVgs0PD+8sCjGdhLD/SZ7bSH0VqjtXT8FK6q4BFTDsNqA==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-codex/0.3.2/40c83fc6299745d6646494da3b28a4e7cf348822}
+  '@crab-shack/connection-codex@0.3.3':
+    resolution: {integrity: sha512-as1RQoSZ9qW4eY3txJ3hMQ/CYchBQruRZkdZ+4JTjAJO1wmsF88+GVNgDl5QvGA2IRZYB247NNrK3+qU63j9ow==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-codex/0.3.3/0270d6bf2d43661391ab597bc945acb7b415f8ea}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
-      '@crab-shack/plugin-acp': ^0.4.10
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
+      '@crab-shack/plugin-acp': ^0.4.11
       vue: ^3.5.44
 
-  '@crab-shack/connection-github@0.1.1':
-    resolution: {integrity: sha512-lPY1A2W5gLuFZXAv1HBfkMmUx7vIRy5McY8Q19vA2p/mp4K/GRAKGAu0OJYVQuu+HSAs/a6VksCp7/SHWKLTTA==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-github/0.1.1/3c39bd87d7dd835fcdbc470ff4c42a9e2a3f35de}
+  '@crab-shack/connection-github@0.1.2':
+    resolution: {integrity: sha512-i2DaQFCEI9kOaNT9d26vQdN6glJdiFObmazHFZwXMhdP5XWMYL+Bf/jewgrxlHwjSTZV/WllMc4aZGFiYhQzWQ==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-github/0.1.2/245b11c8d1bb4912cb85c1fe3c9b5680d46b7f7b}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/connection-heroku@0.2.23':
-    resolution: {integrity: sha512-C08c6J+uRQcrrDOktSCwsVQ9CnYf0Qz5kgGsnsaSkk4Qx2G0fNCbi6rUnCsomqFoRHMNfXKBME7+qSt2CTOT1w==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-heroku/0.2.23/b684495ca108ce00b37454f432d8be502810eadb}
+  '@crab-shack/connection-heroku@0.2.24':
+    resolution: {integrity: sha512-P3SkhQNJUy35iQ3ggs5iWcSqkHhXbEckEItHaBYN4oIFnjxHI9IRG2EzZuZLlN6VzdV+jg+bGH4VQMajzEgR4w==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-heroku/0.2.24/a4d09415009a4277b54bd5224edca3fd23f90dd1}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/connection-jira@0.1.1':
-    resolution: {integrity: sha512-BHfr+4CuFG80BPGTaPTh7pEbjLYVf2pd1qVBM5vFqfKdV99TVLgUCsRPZhVCRF9jT6dhHTgwvpeYaBVfKBizBg==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-jira/0.1.1/0be5653d297d1ab991729d9b27682eadcfe1bada}
+  '@crab-shack/connection-jira@0.1.2':
+    resolution: {integrity: sha512-iWry8BKGTFB/cUkoeoxfHczWRvIb0hldGMEHmJR+3qdUJuJ2M6UFAiyROyNoqaT/DwR59vxhHhGR1BFGE+gc/A==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-jira/0.1.2/3a38beb6840a4d6bc9586d76ff3a0b45c6f6d5c4}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/connection-netlify@0.2.25':
-    resolution: {integrity: sha512-9z3G2MlMxmKD4LjIKBUTP3WJ7tCJqgWmVHxBCxowrZbhjjG+WLLHF5qlCv3pMgpxPiCSDTq0jGQqMlfd0jmwKQ==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-netlify/0.2.25/ca248786367228f684b0ed0cd6068b2de97d51ee}
+  '@crab-shack/connection-netlify@0.2.27':
+    resolution: {integrity: sha512-iFmrpnDrTtLV1theV7EcqQYi5vNN/BnUVe3Dn0clr0PxJzHRoDUQGdLBjWQrUbyt8YSwq1c41KVtZmUdvRfuiw==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-netlify/0.2.27/b5b53b745021e625786d4d6a1832d97dcd855272}
     hasBin: true
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/connection-repository@0.3.37':
-    resolution: {integrity: sha512-hwEz/OoSGLj1CGGpuXLRL0SVmGZ9qvhmOIckwAtWCC3hcpgmeCELxQ+R8XULLy72Jr2MLCb4Hy/3jOpQwNWNiA==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-repository/0.3.37/d72801afbf6a591cb9d3de01be7a6d9646b8dade}
+  '@crab-shack/connection-repository@0.3.39':
+    resolution: {integrity: sha512-AzQQEKJBhzd+/5ZnfV5S0QRGmLkxwy0HBU2ulHNFzs2/RJ5Vksk6V17lC/3eozTz459jGtNPon4AomQ/QcXS7Q==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-repository/0.3.39/06712a33a00d037f980a44b85c12dff0deec0f5b}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/connection-slack@0.5.9':
-    resolution: {integrity: sha512-Mf0Z/7v/3RPl2Q4ZWXlgPbWUaS0Ct4C2AK4Xn4cOgyz74i+BR4Jg1SZ6KW3Deds57bc2IwaB26lySkwtd7e12A==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-slack/0.5.9/0637988a0920552a117e53ff9fc9029837192d5a}
+  '@crab-shack/connection-slack@0.5.10':
+    resolution: {integrity: sha512-w+mdkk7hPJKZeldVPZ9whDNc443KB1/2LavOB3n+wk83zmtFXxJAfadaVOI1TPvtun04Sgeb9SBZFJUsDaP7ug==, tarball: https://npm.pkg.github.com/download/@crab-shack/connection-slack/0.5.10/b801f5a78f651953907ce2af5ef922b92eb1835e}
     hasBin: true
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/platform-cli@0.67.6':
-    resolution: {integrity: sha512-yu1rSJlh9HH47V8jSHGbWSwQdSGh3tQxHE3RnL3XRFMivpQ4Ix/+xtYC/vH9En0LBZ2dZSUg1sHUs754nTAlhA==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-cli/0.67.6/6b2c62d9ea9842380085e59281a935e0aa26a445}
+  '@crab-shack/platform-cli@0.68.5':
+    resolution: {integrity: sha512-l8FtlpIDh6zf9h70uJEI0dS8OFjzu6uKHtIEhTiTRHAtXFt4+UjaqGzA1Q0xL0DjezRszf4ccYUoFoJ0qm4Kgg==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-cli/0.68.5/bbb8bdf17c2995e9fa055fc320ce89c005a0b303}
 
-  '@crab-shack/platform-config@0.67.6':
-    resolution: {integrity: sha512-fwdC8LrcjAHmwvNELwJa4kYK2eb6dqLSqB+28N5M1Sp2VzqT/BY7HOWTaTD9Lwnoa2V5ZEzhy/leLdv9UpKi2g==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-config/0.67.6/0a4ba0eeb4e669b99eab585e140e9bc81c6f0929}
+  '@crab-shack/platform-config@0.68.5':
+    resolution: {integrity: sha512-Vnk2sFGvFEOf3+Ygps2WtqWmXbgeEMYpPB0HxgUQyHw8mbKGR78x9li5aDGLq6MdJzq1JxeICAN+/to9+u11dA==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-config/0.68.5/b90762f526b6e593053db726c761231d2a7a2374}
     hasBin: true
     peerDependencies:
       eslint: ^10.13.0
       vitest: ^5.0.5
 
-  '@crab-shack/platform-daemon@0.67.6':
-    resolution: {integrity: sha512-Je3Wsg/QISIbRbSS//cZpwB/sLv+zr3fkbw72TdCeRiREsGPpNJTx7Xg19ebB4+8iHDctLdW5v6qseJsO3g9LA==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-daemon/0.67.6/0c41e5fe88eac44c6841583b0a58b65deaa34f3f}
+  '@crab-shack/platform-daemon@0.68.5':
+    resolution: {integrity: sha512-2vIpHrv9Qvqk3FRtvhrOQ+Gibh9Gw9AXcOuQTuBJOYQxPn9X7t0eCHQG84lFQu5d7D2WE16ofN2zGnamOgcZ0w==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-daemon/0.68.5/d9519534cb6edf6c04a86f4299e7e3b94a154dc7}
 
-  '@crab-shack/platform-sdk@0.67.6':
-    resolution: {integrity: sha512-jP8sfL7vmJAlgVdEQjnSnXGo04ATMaZJj0oHhCtzwCKW33se2J/Fcwti6Epw3DppFgD0+kttSZA3NlyJkffwxg==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-sdk/0.67.6/617897691fff4fde9985de98421303ee1e737081}
+  '@crab-shack/platform-sdk@0.68.5':
+    resolution: {integrity: sha512-jSUVlt9I6OyoHGOdix67clAUPiZWKsn6jzbK/Tv6MqIYY1b2dj2S23yowcc/O20Araxw7uAfKA4qFxIWXLFkKQ==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-sdk/0.68.5/a540e6e03d06924df18937d279a144b01d5634cf}
     peerDependencies:
       drizzle-orm: ^0.45.4
       hono: ^4.13.14
 
-  '@crab-shack/platform-web@0.67.6':
-    resolution: {integrity: sha512-NLn4JtYhWNECIdyZ4ulIC46LCqX/Z5juC9BFyvrmmmP8G/KEIJvmToVXab7nllZUuHSuX8O2ONqXkwVF/QaQ2g==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-web/0.67.6/17a250e4b4d8507febf9ee522f112c56abe9ee65}
+  '@crab-shack/platform-web@0.68.5':
+    resolution: {integrity: sha512-rbgT1suxwrJdoX/V8PtjhxR292qSCQCb+XLntM4RYXoCocI7B/kejfbRgOR5bJS/gKxQZ1DhViz7ATcv4q9aUA==, tarball: https://npm.pkg.github.com/download/@crab-shack/platform-web/0.68.5/d6c1b2ecf6f43a168fd0237d8f70509526a1c1e1}
     peerDependencies:
       '@nuxt/ui': ^4.12.0
       nuxt: ^4.6.2
       typescript: ~6.0.3
       vue: ^3.5.44
 
-  '@crab-shack/plugin-acp@0.4.10':
-    resolution: {integrity: sha512-13HT6CvlIofbzI5ADk/y8lHwwFo4oYUJgZSP3IDMlr54GM7d1GyU/ioM2hEll8dmAUYsPGFttkPl/sF/K9Rh2w==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-acp/0.4.10/b101d585693e4f3e359b7e587dfd667c6f22eadf}
+  '@crab-shack/plugin-acp@0.4.11':
+    resolution: {integrity: sha512-QguGZIOTT1C6Y5fi0xE/rYTQr+rcTgIi9qtJRA/4NCY2/U+q0pvr7DnHWzjTXVUns39e3uiXP3DCP+k9IpPlhA==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-acp/0.4.11/53a5325073e8d41287f78fa9e7ba6a0712e543ad}
     peerDependencies:
-      '@crab-shack/connection-repository': ^0.3.25
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/connection-repository': ^0.3.38
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
 
-  '@crab-shack/plugin-agents-slack@0.6.1':
-    resolution: {integrity: sha512-QECN19w/lMvwwjjKnCLmogMoRufEVFhhHZNLxn03xfgHzKJf1Go+FGRU7raIG7BJth9ldvJlDUTaawyEaIvCRg==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-agents-slack/0.6.1/e9f11719fe41377d4b859ad70be4080adbdaef94}
+  '@crab-shack/plugin-agents-slack@0.6.2':
+    resolution: {integrity: sha512-Y5hmaaxFEBQRGZrQvYrxy/TJFCdrMm2VUBYlQi+9G2YkeXMhkpCdQ4T5n/x59ZZgKoHnhbOOOz3GryKeXb9Tlw==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-agents-slack/0.6.2/7a686ce16ad407f0f061383960e96dc5a7746308}
     peerDependencies:
-      '@crab-shack/connection-slack': ^0.5.9
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
-      '@crab-shack/plugin-agents': ^0.6.13
+      '@crab-shack/connection-slack': ^0.5.10
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
+      '@crab-shack/plugin-agents': ^0.6.14
       vue: ^3.5.44
 
-  '@crab-shack/plugin-agents@0.6.13':
-    resolution: {integrity: sha512-1RMVYpX/d2BAX19SElvht5hnvxYhdr27bRXT7yYeCK+0L1gcC1xupRIPFUAUWDkfmG7Yv63lTbAbwX1wCBQk0A==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-agents/0.6.13/0b0f63c241438a0094e34252dd39ed213473ffaf}
+  '@crab-shack/plugin-agents@0.6.14':
+    resolution: {integrity: sha512-WedDUTxmQxZQUFwgOUIC4W0bx76LcTERkAATEQg9Yhqy21SYvuhr0IX6R8KTXjc8pRguc29CWoADXKqj6JZl6g==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-agents/0.6.14/7e2ec12d8fc7937c35fa5f87b28ae83224db0005}
     peerDependencies:
-      '@crab-shack/connection-repository': ^0.3.25
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
-      '@crab-shack/plugin-acp': ^0.4.10
+      '@crab-shack/connection-repository': ^0.3.38
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
+      '@crab-shack/plugin-acp': ^0.4.11
       vue: ^3.5.44
 
-  '@crab-shack/plugin-chat-claude-code@0.3.4':
-    resolution: {integrity: sha512-YYYBG+H/1KMiB/iDogXOxSmotwyhCxAi0BD0qyj3+fjfcBadPFs72BC0u4iWIUMt/k1l7zFnnXnnhnZZ64+xNA==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-chat-claude-code/0.3.4/5b7136f84535243cea9de4fc6e11e1fce6edc1ea}
+  '@crab-shack/plugin-chat-claude-code@0.3.5':
+    resolution: {integrity: sha512-e/Nbagm2fk3cl7EAMA+icH9QjXQ2XVAMS/0+LHLh8L2peGrpbCJWpHMrblrb8s7F26PSM9EuzjH/rTJFAgncGg==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-chat-claude-code/0.3.5/5c651525fa0d6fea52607771b46fce9710bf5908}
     peerDependencies:
-      '@crab-shack/connection-claude-code': ^0.3.1
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
-      '@crab-shack/plugin-acp': ^0.4.9
+      '@crab-shack/connection-claude-code': ^0.3.3
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
+      '@crab-shack/plugin-acp': ^0.4.11
       vue: ^3.5.44
 
-  '@crab-shack/plugin-chat-codex@0.3.4':
-    resolution: {integrity: sha512-PkO8ARdZho3MZHQjWztI2/CAPrMLhOrFMn+fb4ugTi+cZmtHVvvPgG7xgBjcGPHB28tMptlxP4rIYiOhQXjkDA==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-chat-codex/0.3.4/52bbc46569fa66934b1680f921ea2b4b0038dfbd}
+  '@crab-shack/plugin-chat-codex@0.3.5':
+    resolution: {integrity: sha512-oxd8fgQSYriPhF13red1MwbG5kCPG2lFdMtXt5QixFvAdQM+vi5mBgHegwVNcDgbnYiAC7NHx8TEuSzapg3/oA==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-chat-codex/0.3.5/f4d1f5b0be91a55ba89c7b9c159e11105c13d0f7}
     peerDependencies:
-      '@crab-shack/connection-codex': ^0.3.1
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
-      '@crab-shack/plugin-acp': ^0.4.9
+      '@crab-shack/connection-codex': ^0.3.3
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
+      '@crab-shack/plugin-acp': ^0.4.11
       vue: ^3.5.44
 
-  '@crab-shack/plugin-deployments@0.4.31':
-    resolution: {integrity: sha512-H2aG+jiIijfc3xhBbQyZyYzfqQKGjxRSHE7KUqQbiyfosBoG9Os6yfc9e9h8TIhYjnoE+ur11r+KM033h+D2Hw==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-deployments/0.4.31/47fcc4e94e8be421cee9697fd7994ab0b02d8d3e}
+  '@crab-shack/plugin-deployments@0.4.35':
+    resolution: {integrity: sha512-eAQvFqClLghfQJIcbQM5dmF7RqRmLpmsnf15U/BGfkEYF1ibMMuXfDnu+uqcEcNPhEebi4CwsmL1aaHxdrT8jg==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-deployments/0.4.35/eb639ef4510b0ec498c05f5ec9752cedba373d90}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/plugin-github-issues@0.1.4':
-    resolution: {integrity: sha512-NDXGhJZNg4Q34ni+bdTlZ13T5hYsk+N4jAy+2lWiWUOxngjzDtUA2yxjbhBe2Eou3m8a5xvF00Oxy9Z9WwNscw==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-github-issues/0.1.4/8dbc6c64b7251148ee529767c960076c1adfff99}
+  '@crab-shack/plugin-github-issues@0.1.5':
+    resolution: {integrity: sha512-1lNw1ScVL0Fc0Wpp/z9qpUIcUzcIDltqon7JpR6/REjw/ANgKYJQX7ok2mHYuk1JMQ7vB97ssw4p907TOA8miA==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-github-issues/0.1.5/89508a85fb6da8477c04cc1b6f8f21a49ebd8f19}
     peerDependencies:
-      '@crab-shack/connection-github': ^0.1.1
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/connection-github': ^0.1.2
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/plugin-issues@0.2.24':
-    resolution: {integrity: sha512-RXXGIwFWd6t4qVNsPximcJ0JcCa9VO9nDc/e0yozQDSnPj/fid4i0FHnTPTsf4yFXOFyrjiGmtx+Yx2DcCWmfw==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-issues/0.2.24/940b6bb502e4da660b305d457c3025eb39929510}
+  '@crab-shack/plugin-issues@0.2.25':
+    resolution: {integrity: sha512-OUO4rjjXjJjLfCHZNF08C699tjOY1tDu3sg+/xbrDRI+jvASS5ivvAI8quZfwlNJbaH1llI5GIFmCLe5yVUp5Q==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-issues/0.2.25/a06f5be8d6ea7c0513576e4a5ed9b84e1a1204e2}
     peerDependencies:
-      '@crab-shack/connection-repository': ^0.3.37
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/connection-repository': ^0.3.38
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/plugin-jira-issues@0.1.4':
-    resolution: {integrity: sha512-MHiydXGDlBqT5ZzlNGsLjQLQiWpC0azxhV8geLwEBEUSYhAwO0kLPT9lI4FI+DxiMN+V7DHM2k2fcU5c1SqJTw==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-jira-issues/0.1.4/210a6d1cede8eb951915395f93df578fd6b407ff}
+  '@crab-shack/plugin-jira-issues@0.1.5':
+    resolution: {integrity: sha512-PfHLlQm6OZUPAJ5HQiou5052yuzGHsCaWh9ihs/IhUkYoRsroijj5L05IL6bryA8uD+aCXlx84OxooE6x9zlLQ==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-jira-issues/0.1.5/b5e3c5c8fa8ffcd097893765f15aac24a34ec2f1}
     peerDependencies:
-      '@crab-shack/connection-jira': ^0.1.1
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/connection-jira': ^0.1.2
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/plugin-uptime@0.3.21':
-    resolution: {integrity: sha512-VJW2EA0qoZqglKw6eS9HcyCfSAvpKKJhU7I4NFttcMKJFsWF7ejdRyMPVM+LEScnUmMSlg9MYw9CciKVdTRipg==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-uptime/0.3.21/c29be77ff0d5cb6e1064065dfad3be52439b2ad7}
+  '@crab-shack/plugin-uptime@0.3.22':
+    resolution: {integrity: sha512-cHZPlJu3RPNHscdUOu28CYD7XMq4Eg+0C1LNmJEypqBzYPgdF6CUfjV5Vz9rpjrOkY/hUwxsS1TwyztVWlfzKA==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-uptime/0.3.22/cbd6e94d0be0d3b013c18bc2e9c36a0505ce0e28}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
       vue: ^3.5.44
 
-  '@crab-shack/plugin-worktrees@0.3.18':
-    resolution: {integrity: sha512-2/8ldgA3l+RHnf1OUPMhwCL3XxeMLACKuZusc7UiO2pvfZX7qj60yeaMphq7DfMixg8dweGkgw1Fu4Cnmft06w==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-worktrees/0.3.18/7e8f6bb99222684fca1a0e676905906a32df62fe}
+  '@crab-shack/plugin-worktrees@0.3.19':
+    resolution: {integrity: sha512-ow9f6HQC7j1oJi8MqifmiAp5x/Bw43BP2UlCLUL+T8unsV7XDww7UktvIM9uqaDBlKT9e7evCNaErGkPVOwbTg==, tarball: https://npm.pkg.github.com/download/@crab-shack/plugin-worktrees/0.3.19/c8bbc8b16ef6d5bdab292a8c1b9207a6f1754cc6}
     peerDependencies:
-      '@crab-shack/platform-daemon': '>=0.67.0 <1.0.0'
-      '@crab-shack/platform-sdk': '>=0.67.0 <1.0.0'
+      '@crab-shack/platform-daemon': '>=0.68.3 <1.0.0'
+      '@crab-shack/platform-sdk': '>=0.68.3 <1.0.0'
 
   '@csstools/css-tokenizer@4.0.2':
     resolution: {integrity: sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==}
@@ -7267,10 +7267,10 @@ snapshots:
 
   '@colordx/core@7.3.0': {}
 
-  '@crab-shack/capabilities-testing@0.1.50(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))':
+  '@crab-shack/capabilities-testing@0.1.51(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))':
     dependencies:
       '@crab-shack/claude-acp': 0.1.2
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
@@ -7281,49 +7281,49 @@ snapshots:
       '@agentclientprotocol/sdk': 1.4.0(zod@4.6.7)
       zod: 4.6.7
 
-  '@crab-shack/connection-claude-code@0.3.2(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7))(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/connection-claude-code@0.3.3(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff))(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
-      '@crab-shack/plugin-acp': 0.4.10(dd1f9290b9a623e428460b2f32fed7a7)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/plugin-acp': 0.4.11(151fd8c2e2ba80566d0073d2852e95ff)
       vue: 3.5.44(typescript@6.0.3)
 
-  '@crab-shack/connection-codex@0.3.2(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7))(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/connection-codex@0.3.3(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff))(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
-      '@crab-shack/plugin-acp': 0.4.10(dd1f9290b9a623e428460b2f32fed7a7)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/plugin-acp': 0.4.11(151fd8c2e2ba80566d0073d2852e95ff)
       vue: 3.5.44(typescript@6.0.3)
 
-  '@crab-shack/connection-github@0.1.1(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/connection-github@0.1.2(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       vue: 3.5.44(typescript@6.0.3)
 
-  '@crab-shack/connection-heroku@0.2.23(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/connection-heroku@0.2.24(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       vue: 3.5.44(typescript@6.0.3)
 
-  '@crab-shack/connection-jira@0.1.1(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/connection-jira@0.1.2(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       marked: 17.0.6
       vue: 3.5.44(typescript@6.0.3)
 
-  '@crab-shack/connection-netlify@0.2.25(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/connection-netlify@0.2.27(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       vue: 3.5.44(typescript@6.0.3)
 
-  '@crab-shack/connection-repository@0.3.37(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/connection-repository@0.3.39(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
       vue: 3.5.44(typescript@6.0.3)
@@ -7361,20 +7361,20 @@ snapshots:
       - sql.js
       - sqlite3
 
-  '@crab-shack/connection-slack@0.5.9(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/connection-slack@0.5.10(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       vue: 3.5.44(typescript@6.0.3)
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@crab-shack/platform-cli@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(hono@4.13.14)(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))':
+  '@crab-shack/platform-cli@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(hono@4.13.14)(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))':
     dependencies:
-      '@crab-shack/platform-config': 0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-config': 0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
     transitivePeerDependencies:
       - drizzle-orm
       - eslint
@@ -7383,7 +7383,7 @@ snapshots:
       - typescript
       - vitest
 
-  '@crab-shack/platform-config@0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))':
+  '@crab-shack/platform-config@0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))
       eslint: 10.13.0(jiti@2.7.0)(supports-color@10.2.2)
@@ -7396,11 +7396,11 @@ snapshots:
       - supports-color
       - typescript
 
-  '@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))':
+  '@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))':
     dependencies:
       '@agentclientprotocol/sdk': 1.4.0(zod@4.6.7)
-      '@crab-shack/platform-config': 0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-config': 0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       '@hono/node-server': 2.1.5(hono@4.13.14)
       '@mastra/core': 1.79.0(supports-color@10.2.2)(zod@4.6.7)
       '@mastra/libsql': 1.27.0(@mastra/core@1.79.0(supports-color@10.2.2)(zod@4.6.7))
@@ -7460,16 +7460,16 @@ snapshots:
       - zod-openapi
       - zod-to-json-schema
 
-  '@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)':
+  '@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)':
     dependencies:
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
       yaml: 2.9.1
 
-  '@crab-shack/platform-web@0.67.6(4676216cbc62d6024024456077fb9c20)':
+  '@crab-shack/platform-web@0.68.5(4676216cbc62d6024024456077fb9c20)':
     dependencies:
-      '@crab-shack/platform-config': 0.67.6(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-config': 0.68.5(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       '@iconify-json/lucide': 1.2.147
       '@nuxt/eslint': 1.17.0(@nuxt/schema@4.6.2)(@typescript-eslint/utils@8.72.0(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.44)(confbox@0.3.1)(crossws@0.4.16(srvx@1.0.7))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.4)(rolldown@1.2.15)(rollup@4.65.1)(srvx@1.0.7)(supports-color@10.2.2)(typescript@6.0.3)(unplugin@3.5.0(esbuild@0.28.2)(rolldown@1.2.15)(rollup@4.65.1)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       '@nuxt/eslint-config': 1.17.0(@typescript-eslint/utils@8.72.0(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.44)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
@@ -7524,14 +7524,14 @@ snapshots:
       - vitest
       - webpack
 
-  '@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7)':
+  '@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff)':
     dependencies:
       '@agentclientprotocol/codex-acp': 2.3.0
       '@agentclientprotocol/sdk': 1.4.0(zod@4.6.7)
       '@crab-shack/claude-acp': 0.1.2
-      '@crab-shack/connection-repository': 0.3.37(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/connection-repository': 0.3.39(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
       zod: 4.6.7
@@ -7567,13 +7567,13 @@ snapshots:
       - sql.js
       - sqlite3
 
-  '@crab-shack/plugin-agents-slack@0.6.1(265fb22953ccda7f7b08b9ae6b3159ff)':
+  '@crab-shack/plugin-agents-slack@0.6.2(a91fb8a76981402aaabe5aa77d8a03b1)':
     dependencies:
       '@crab-shack/claude-acp': 0.1.2
-      '@crab-shack/connection-slack': 0.5.9(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
-      '@crab-shack/plugin-agents': 0.6.13(c90d6330b01b5ccdffed266f45e6aea3)
+      '@crab-shack/connection-slack': 0.5.10(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/plugin-agents': 0.6.14(365ed616b434670b0c5399e34de0e6e7)
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
       vue: 3.5.44(typescript@6.0.3)
@@ -7610,12 +7610,12 @@ snapshots:
       - sql.js
       - sqlite3
 
-  '@crab-shack/plugin-agents@0.6.13(c90d6330b01b5ccdffed266f45e6aea3)':
+  '@crab-shack/plugin-agents@0.6.14(365ed616b434670b0c5399e34de0e6e7)':
     dependencies:
-      '@crab-shack/connection-repository': 0.3.37(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
-      '@crab-shack/plugin-acp': 0.4.10(dd1f9290b9a623e428460b2f32fed7a7)
+      '@crab-shack/connection-repository': 0.3.39(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/plugin-acp': 0.4.11(151fd8c2e2ba80566d0073d2852e95ff)
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
       vue: 3.5.44(typescript@6.0.3)
@@ -7652,26 +7652,26 @@ snapshots:
       - sql.js
       - sqlite3
 
-  '@crab-shack/plugin-chat-claude-code@0.3.4(b5e1655bca1fe8b4431231c2f2c57875)':
+  '@crab-shack/plugin-chat-claude-code@0.3.5(dd4e1d564d43383c91d8942118b40def)':
     dependencies:
-      '@crab-shack/connection-claude-code': 0.3.2(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
-      '@crab-shack/plugin-acp': 0.4.10(dd1f9290b9a623e428460b2f32fed7a7)
+      '@crab-shack/connection-claude-code': 0.3.3(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/plugin-acp': 0.4.11(151fd8c2e2ba80566d0073d2852e95ff)
       vue: 3.5.44(typescript@6.0.3)
 
-  '@crab-shack/plugin-chat-codex@0.3.4(fab146539380a27f841a51ded4b2c735)':
+  '@crab-shack/plugin-chat-codex@0.3.5(ac9f65c1547ea4e453f6ce43912c552d)':
     dependencies:
-      '@crab-shack/connection-codex': 0.3.2(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.10(dd1f9290b9a623e428460b2f32fed7a7))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
-      '@crab-shack/plugin-acp': 0.4.10(dd1f9290b9a623e428460b2f32fed7a7)
+      '@crab-shack/connection-codex': 0.3.3(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@crab-shack/plugin-acp@0.4.11(151fd8c2e2ba80566d0073d2852e95ff))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/plugin-acp': 0.4.11(151fd8c2e2ba80566d0073d2852e95ff)
       vue: 3.5.44(typescript@6.0.3)
 
-  '@crab-shack/plugin-deployments@0.4.31(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/plugin-deployments@0.4.35(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
       vue: 3.5.44(typescript@6.0.3)
@@ -7708,21 +7708,21 @@ snapshots:
       - sql.js
       - sqlite3
 
-  '@crab-shack/plugin-github-issues@0.1.4(f4bb1e6cf9a37812a098c539b05f02e3)':
+  '@crab-shack/plugin-github-issues@0.1.5(e64007e59adb9dc9d3e6c6d6091bfb05)':
     dependencies:
-      '@crab-shack/connection-github': 0.1.1(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/connection-github': 0.1.2(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       hono: 4.13.14
       marked: 17.0.6
       vue: 3.5.44(typescript@6.0.3)
       zod: 4.6.7
 
-  '@crab-shack/plugin-issues@0.2.24(560d9d95ed9090c448bf4455788ffbba)':
+  '@crab-shack/plugin-issues@0.2.25(d5969e62119e5a5c6e9cea4f44fd77eb)':
     dependencies:
-      '@crab-shack/connection-repository': 0.3.37(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/connection-repository': 0.3.39(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
       marked: 17.0.6
@@ -7760,20 +7760,20 @@ snapshots:
       - sql.js
       - sqlite3
 
-  '@crab-shack/plugin-jira-issues@0.1.4(860301ffc52722e6c39d17cf8404178e)':
+  '@crab-shack/plugin-jira-issues@0.1.5(c0da39e6253a20cbc745c16f5dfd0fc2)':
     dependencies:
-      '@crab-shack/connection-jira': 0.1.1(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/connection-jira': 0.1.2(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(vue@3.5.44(typescript@6.0.3))
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       hono: 4.13.14
       marked: 17.0.6
       vue: 3.5.44(typescript@6.0.3)
       zod: 4.6.7
 
-  '@crab-shack/plugin-uptime@0.3.21(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))':
+  '@crab-shack/plugin-uptime@0.3.22(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
       vue: 3.5.44(typescript@6.0.3)
@@ -7810,10 +7810,10 @@ snapshots:
       - sql.js
       - sqlite3
 
-  '@crab-shack/plugin-worktrees@0.3.18(@crab-shack/platform-daemon@0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)':
+  '@crab-shack/plugin-worktrees@0.3.19(@crab-shack/platform-daemon@0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))))(@crab-shack/platform-sdk@0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14))(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)':
     dependencies:
-      '@crab-shack/platform-daemon': 0.67.6(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@crab-shack/platform-sdk': 0.67.6(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
+      '@crab-shack/platform-daemon': 0.68.5(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(eslint@10.13.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.0.5(@types/node@22.20.5)(happy-dom@21.0.4)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@crab-shack/platform-sdk': 0.68.5(drizzle-orm@0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3))(hono@4.13.14)
       drizzle-orm: 0.45.4(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.0.3)
       hono: 4.13.14
     transitivePeerDependencies:

@@ -14,8 +14,8 @@
   },
   "dependencies": {
     "@candy-mountain/candy-mountain": "workspace:*",
-    "@crab-shack/platform-cli": "0.67.6",
-    "@crab-shack/platform-config": "0.67.6"
+    "@crab-shack/platform-cli": "0.68.5",
+    "@crab-shack/platform-config": "0.68.5"
   },
   "devDependencies": {
     "tsdown": "^0.23.2"
